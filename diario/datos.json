@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T04:33:27+00:00",
+ "generado": "2026-12-04T07:04:58+00:00",
  "universo": [
   {
    "simbolo": "SPX",
@@ -213,8 +213,8 @@
    "fuente": "Yahoo"
   },
   "NDX": {
-   "precio": 27610.9921875,
-   "cambio_pct": 0.8894897307637262,
+   "precio": 27610.990234375,
+   "cambio_pct": 0.8894825941210716,
    "cierre_previo": 27367.560546875,
    "maximo_52": 31361.37,
    "minimo_52": 22841.42,
@@ -226,13 +226,13 @@
    "cambio_pct": 0.4352553175128504,
    "cierre_previo": 18.3799991607666,
    "maximo_52": 40.03,
-   "minimo_52": 13.38,
+   "minimo_52": 0.0,
    "fecha": "2026-12-03",
    "fuente": "Yahoo"
   },
   "DXY": {
-   "precio": 105.1050033569336,
-   "cambio_pct": 0.061883511842819594,
+   "precio": 105.12100219726562,
+   "cambio_pct": 0.07711470014497568,
    "cierre_previo": 105.04000091552734,
    "maximo_52": 105.163,
    "minimo_52": 95.55,
@@ -240,8 +240,8 @@
    "fuente": "Yahoo"
   },
   "NIKKEI": {
-   "precio": 60290.76953125,
-   "cambio_pct": -2.141098978743139,
+   "precio": 59944.73046875,
+   "cambio_pct": -2.7027604508051972,
    "cierre_previo": 61609.8984375,
    "maximo_52": 72831.73,
    "minimo_52": 48643.78,
@@ -249,8 +249,8 @@
    "fuente": "Yahoo"
   },
   "KOSPI": {
-   "precio": 5349.60009765625,
-   "cambio_pct": -3.0565724634353364,
+   "precio": 5241.5498046875,
+   "cambio_pct": -5.014618963268058,
    "cierre_previo": 5518.27001953125,
    "maximo_52": 9385.59,
    "minimo_52": 3975.5,
@@ -258,8 +258,8 @@
    "fuente": "Yahoo"
   },
   "ORO": {
-   "precio": 3710.5,
-   "cambio_pct": -1.6017370894997551,
+   "precio": 3671.800048828125,
+   "cambio_pct": -2.628016019572166,
    "cierre_previo": 3770.89990234375,
    "maximo_52": 5586.2,
    "minimo_52": 3425.2,
@@ -268,8 +268,8 @@
    "contrato": "GCG27.CMX"
   },
   "PLATA": {
-   "precio": 44.67499923706055,
-   "cambio_pct": -3.6823840727361,
+   "precio": 43.53499984741211,
+   "cambio_pct": -6.150961939793698,
    "cierre_previo": 46.382999420166016,
    "maximo_52": 121.3,
    "minimo_52": 40.052,
@@ -279,8 +279,8 @@
    "contrato": "SIH27.CMX"
   },
   "COBRE": {
-   "precio": 5.577000141143799,
-   "cambio_pct": -2.0805856904979714,
+   "precio": 5.5295000076293945,
+   "cambio_pct": -2.914579797659622,
    "cierre_previo": 5.695499897003174,
    "maximo_52": 6.83,
    "minimo_52": 5.21,
@@ -290,8 +290,8 @@
    "contrato": "HGH27.CMX"
   },
   "WTI": {
-   "precio": 83.5999984741211,
-   "cambio_pct": -0.9009034266616811,
+   "precio": 84.0,
+   "cambio_pct": -0.4267432524264203,
    "cierre_previo": 84.36000061035156,
    "maximo_52": 119.48,
    "minimo_52": 54.98,
@@ -300,8 +300,8 @@
    "contrato": "CLF27.NYM"
   },
   "BRENT": {
-   "precio": 89.41999816894531,
-   "cambio_pct": -0.9416179303540329,
+   "precio": 89.77999877929688,
+   "cambio_pct": -0.5428136501511305,
    "cierre_previo": 90.2699966430664,
    "maximo_52": 126.1,
    "minimo_52": 58.72,
@@ -311,41 +311,41 @@
    "contrato": "BZH27.NYM"
   },
   "US3M": {
-   "precio": 4.213000297546387,
-   "cambio_pct": -0.0474461439882945,
+   "precio": 4.2129998207092285,
+   "cambio_pct": -0.04745745685048597,
    "cierre_previo": 4.215000152587891,
    "maximo_52": 4.223,
-   "minimo_52": 3.507,
+   "minimo_52": 0.0,
    "fecha": "2026-12-03",
    "fuente": "Yahoo",
-   "pb": -0.19998550415039062
+   "pb": -0.20003318786621094
   },
   "US5Y": {
    "precio": 4.922999858856201,
    "cambio_pct": 0.08131144464400553,
    "cierre_previo": 4.919000148773193,
    "maximo_52": 5.153,
-   "minimo_52": 3.507,
+   "minimo_52": 0.0,
    "fecha": "2026-12-03",
    "fuente": "Yahoo",
    "pb": 0.39997100830078125
   },
   "US10Y": {
-   "precio": 5.075999736785889,
-   "cambio_pct": -9.393954647496372e-06,
+   "precio": 5.076000213623047,
+   "cambio_pct": 0.0,
    "cierre_previo": 5.076000213623047,
    "maximo_52": 5.364,
-   "minimo_52": 3.956,
+   "minimo_52": 0.0,
    "fecha": "2026-12-03",
    "fuente": "Yahoo",
-   "pb": -4.76837158203125e-05
+   "pb": 0.0
   },
   "US30Y": {
    "precio": 5.418000221252441,
    "cambio_pct": -0.12903169099195422,
    "cierre_previo": 5.425000190734863,
    "maximo_52": 5.732,
-   "minimo_52": 4.627,
+   "minimo_52": 0.0,
    "fecha": "2026-12-03",
    "fuente": "Yahoo",
    "pb": -0.6999969482421875
@@ -519,32 +519,32 @@
    "fecha": "2026-12-03"
   },
   "EUR/USD": {
-   "precio": 1.08107,
-   "cambio_pct": -0.10164762,
+   "precio": 1.08033,
+   "cambio_pct": -0.17002874,
    "cierre_previo": 1.08217,
    "maximo_52": 1.20656,
-   "minimo_52": 1.08041,
+   "minimo_52": 1.0803,
    "fecha": "2026-12-04"
   },
   "USD/JPY": {
-   "precio": 160.86215,
-   "cambio_pct": 0.11615958,
+   "precio": 160.85869,
+   "cambio_pct": 0.11400617,
    "cierre_previo": 160.67551,
    "maximo_52": 164.08805,
    "minimo_52": 152.0463,
    "fecha": "2026-12-04"
   },
   "USD/CNY": {
-   "precio": 6.6664,
-   "cambio_pct": 0.080167421,
+   "precio": 6.66752,
+   "cambio_pct": 0.096981561,
    "cierre_previo": 6.66106,
    "maximo_52": 7.07913,
    "minimo_52": 6.62334,
    "fecha": "2026-12-04"
   },
   "BTC/USD": {
-   "precio": 52119.01,
-   "cambio_pct": -1.38904,
+   "precio": 51233.08,
+   "cambio_pct": -3.065247,
    "cierre_previo": 52853.16,
    "maximo_52": 97924.49,
    "minimo_52": 50855.0,
@@ -554,83 +554,88 @@
  "titulares": [
   {
    "fuente": "Economia",
-   "titular": "Stocks reverse gain on AI jitters, bitcoin extends fall on encryption fear",
-   "fecha": "2026-12-04 03:12:19"
-  },
-  {
-   "fuente": "Economia",
-   "titular": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
-   "fecha": "2026-12-04 02:24:34"
-  },
-  {
-   "fuente": "Economia",
-   "titular": "Chinese cybersecurity stocks surge amid growing fears about data security",
-   "fecha": "2026-12-04 02:01:02"
-  },
-  {
-   "fuente": "Economia",
    "titular": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
-   "fecha": "2026-12-04 02:00:40"
+   "fecha": "2026-12-04 06:42:19"
   },
   {
    "fuente": "Economia",
-   "titular": "China’s central bank to assess AI impact, keep policy supportive",
-   "fecha": "2026-12-04 01:48:41"
+   "titular": "Citi says risks tilt to upside for European stocks, sets 2027 target",
+   "fecha": "2026-12-04 06:33:42"
   },
   {
    "fuente": "Economia",
-   "titular": "Indonesia central bank remains in the market to stabilise rupiah after new record low",
-   "fecha": "2026-12-04 01:43:12"
+   "titular": "Stocks drop as AI jitters return, bitcoin extends fall on encryption fear",
+   "fecha": "2026-12-04 06:18:35"
   },
   {
    "fuente": "Economia",
-   "titular": "Wall Street ends mixed after US senators grill Nvidia CEO",
-   "fecha": "2026-12-04 00:12:21"
+   "titular": "India surprises with outsized hike, stays hawkish as inflation risks grow",
+   "fecha": "2026-12-04 06:12:17"
   },
   {
    "fuente": "Economia",
-   "titular": "California attorney general says he will no longer defend the death penalty",
-   "fecha": "2026-12-04 00:06:39"
+   "titular": "China to showcase stealth jets, robot soldiers at its biggest air show",
+   "fecha": "2026-12-04 06:00:41"
+  },
+  {
+   "fuente": "Economia",
+   "titular": "BOJ sees rising inflation risks, but no wage-price spiral, sources say",
+   "fecha": "2026-12-04 05:54:37"
+  },
+  {
+   "fuente": "Economia",
+   "titular": "UK new car sales hit best November since 2017, EVs surge",
+   "fecha": "2026-12-04 05:43:52"
+  },
+  {
+   "fuente": "Economia",
+   "titular": "Morning Bid: From AI jitters to crypto nerves",
+   "fecha": "2026-12-04 05:42:55"
   },
   {
    "fuente": "Mercados",
-   "titular": "Why is MiniMax stock surging today?",
-   "fecha": "2026-12-04 04:23:02"
+   "titular": "Zero Debt at 15x Earnings: Inside the Payroll Stock Wall Street Missed",
+   "fecha": "2026-12-04 06:44:53"
   },
   {
    "fuente": "Mercados",
-   "titular": "Asian stocks slide as OpenAI revenue shortfall rekindles AI spending fears",
-   "fecha": "2026-12-04 04:16:47"
+   "titular": "Holiday Gift Buyers Are Hunting Handmade—Yet Etsy Trades at 11x P/E",
+   "fecha": "2026-12-04 06:44:14"
   },
   {
    "fuente": "Mercados",
-   "titular": "Woolworths says cyber incident exposed database of 14 million member records",
-   "fecha": "2026-12-04 04:12:23"
+   "titular": "Kids Spend Hours on Roblox Every Day—Yet the Stock Remains Unprofitable",
+   "fecha": "2026-12-04 06:44:05"
   },
   {
    "fuente": "Mercados",
-   "titular": "+107% since picked: AI’s IT services pick doubles ahead of the jobs report",
-   "fecha": "2026-12-04 04:00:12"
+   "titular": "Neighborhood Restaurants Run on Toast—Now Profit Is Set to Jump 145%",
+   "fecha": "2026-12-04 06:43:54"
   },
   {
    "fuente": "Mercados",
-   "titular": "Why is Neuren Pharmaceuticals stock climbing today?",
-   "fecha": "2026-12-04 03:45:13"
+   "titular": "Indigo Paints board approves ₹200 crore share buyback",
+   "fecha": "2026-12-04 06:42:12"
   },
   {
    "fuente": "Mercados",
-   "titular": "Why is Zip Co stock surging today?",
-   "fecha": "2026-12-04 03:45:10"
+   "titular": "Why is Indigo Paints stock rallying today?",
+   "fecha": "2026-12-04 06:41:35"
   },
   {
    "fuente": "Mercados",
-   "titular": "China’s MiniMax surges after release of new M4 AI model",
-   "fecha": "2026-12-04 03:31:49"
+   "titular": "Round-the-clock trading looms, bringing headaches and opportunities",
+   "fecha": "2026-12-04 06:30:21"
   },
   {
    "fuente": "Mercados",
-   "titular": "Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails",
-   "fecha": "2026-12-04 03:30:20"
+   "titular": "Fear AI could break encryption sends investors chasing quantum-safe assets",
+   "fecha": "2026-12-04 06:24:18"
+  },
+  {
+   "fuente": "Divisas",
+   "titular": "Dollar at 20-mth high, set for strong week with payrolls, rate hike on the horizon",
+   "fecha": "2026-12-04 05:10:38"
   },
   {
    "fuente": "Divisas",
@@ -668,24 +673,19 @@
    "fecha": "2026-12-02 12:37:45"
   },
   {
-   "fuente": "Divisas",
-   "titular": "Sterling today: Pound steady as firm U.S. rates keep dollar bid",
-   "fecha": "2026-12-02 09:54:09"
-  },
-  {
    "fuente": "Materias",
    "titular": "Oil set for strongest weekly gain since October as Hormuz tensions persist",
-   "fecha": "2026-12-04 02:55:47"
+   "fecha": "2026-12-04 05:50:52"
   },
   {
    "fuente": "Materias",
-   "titular": "Gold holds weekly advance as crypto selloff revives safe-haven demand",
-   "fecha": "2026-12-04 02:32:49"
+   "titular": "Gold retreats nearly 2% but remains on track for second weekly gain",
+   "fecha": "2026-12-04 05:28:19"
   },
   {
    "fuente": "Materias",
-   "titular": "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
-   "fecha": "2026-12-04 01:42:26"
+   "titular": "Oil extends decline as rising US supply offsets Middle East disruptions",
+   "fecha": "2026-12-04 04:48:52"
   },
   {
    "fuente": "Materias",
@@ -711,6 +711,11 @@
    "fuente": "Materias",
    "titular": "ICE canola futures drop ahead of Canada crop report",
    "fecha": "2026-12-03 20:05:23"
+  },
+  {
+   "fuente": "Cripto",
+   "titular": "Bitcoin slumps to 28-mth low as AI security risks, rate fears weigh",
+   "fecha": "2026-12-04 05:28:41"
   },
   {
    "fuente": "Cripto",
@@ -748,9 +753,9 @@
    "fecha": "2026-12-03 12:10:00"
   },
   {
-   "fuente": "Cripto",
-   "titular": "Bitcoin Falls 10% In Bearish Trade",
-   "fecha": "2026-12-03 09:53:00"
+   "fuente": "CNBC mercados",
+   "titular": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+   "fecha": "Fri, 04 Dec 2026 05:17:33 GMT"
   },
   {
    "fuente": "CNBC mercados",
@@ -788,9 +793,9 @@
    "fecha": "Tue, 01 Dec 2026 17:09:44 GMT"
   },
   {
-   "fuente": "CNBC mercados",
-   "titular": "China restricts exports of humanoid robots — and underlying tech",
-   "fecha": "Wed, 02 Dec 2026 13:11:42 GMT"
+   "fuente": "CNBC economia",
+   "titular": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+   "fecha": "Fri, 04 Dec 2026 06:03:37 GMT"
   },
   {
    "fuente": "CNBC economia",
@@ -826,11 +831,6 @@
    "fuente": "CNBC economia",
    "titular": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
    "fecha": "Tue, 01 Dec 2026 19:57:38 GMT"
-  },
-  {
-   "fuente": "CNBC economia",
-   "titular": "Job openings rose in October to highest level in more than two years",
-   "fecha": "Tue, 01 Dec 2026 17:01:17 GMT"
   }
  ],
  "fallos": [
@@ -1120,6 +1120,141 @@
    ],
    "ya": [
     {
+     "fecha": "2026-12-03",
+     "ticker": "RY",
+     "empresa": "Royal Bank Of Canada",
+     "cuando": "antes de abrir",
+     "consenso": 2.94,
+     "real": 2.76,
+     "sorpresa": -6.12,
+     "ano_pasado": null,
+     "cap": 260831789000.0,
+     "nota": "consenso 2.94 $",
+     "reaccion_pct": -0.48,
+     "resumen": "falló el consenso por 6.1 % (2.76 $ frente a 2.94 $), reacción del 2026-12-03",
+     "batio_y_cayo": false
+    },
+    {
+     "fecha": "2026-12-03",
+     "ticker": "TD",
+     "empresa": "Toronto Dominion Bank (The",
+     "cuando": "antes de abrir",
+     "consenso": 1.76,
+     "real": 1.57,
+     "sorpresa": -10.8,
+     "ano_pasado": null,
+     "cap": 191584944000.0,
+     "nota": "consenso 1.76 $",
+     "reaccion_pct": -4.13,
+     "resumen": "falló el consenso por 10.8 % (1.57 $ frente a 1.76 $), reacción del 2026-12-03",
+     "batio_y_cayo": false
+    },
+    {
+     "fecha": "2026-12-03",
+     "ticker": "CM",
+     "empresa": "Canadian Imperial Bank of ",
+     "cuando": "antes de abrir",
+     "consenso": 1.73,
+     "real": 1.57,
+     "sorpresa": -9.25,
+     "ano_pasado": null,
+     "cap": 95649210000.0,
+     "nota": "consenso 1.73 $",
+     "reaccion_pct": 3.42,
+     "resumen": "falló el consenso por 9.2 % (1.57 $ frente a 1.73 $), reacción del 2026-12-03",
+     "batio_y_cayo": false
+    },
+    {
+     "fecha": "2026-12-03",
+     "ticker": "VEEV",
+     "empresa": "Veeva Systems",
+     "cuando": "tras el cierre",
+     "consenso": 1.68,
+     "real": 1.42,
+     "sorpresa": -15.48,
+     "ano_pasado": null,
+     "cap": 44071588000.0,
+     "nota": "consenso 1.68 $",
+     "reaccion_pct": null,
+     "resumen": "falló el consenso por 15.5 % (1.42 $ frente a 1.68 $)",
+     "batio_y_cayo": false
+    },
+    {
+     "fecha": "2026-12-03",
+     "ticker": "KR",
+     "empresa": "Kroger Company (The)",
+     "cuando": "antes de abrir",
+     "consenso": 1.16,
+     "real": 1.05,
+     "sorpresa": -9.48,
+     "ano_pasado": null,
+     "cap": 39534006000.0,
+     "nota": "consenso 1.16 $",
+     "reaccion_pct": 1.21,
+     "resumen": "falló el consenso por 9.5 % (1.05 $ frente a 1.16 $), reacción del 2026-12-03",
+     "batio_y_cayo": false
+    },
+    {
+     "fecha": "2026-12-03",
+     "ticker": "DG",
+     "empresa": "Dollar General",
+     "cuando": "antes de abrir",
+     "consenso": 1.41,
+     "real": 1.28,
+     "sorpresa": -9.22,
+     "ano_pasado": null,
+     "cap": 29412630500.0,
+     "nota": "consenso 1.41 $",
+     "reaccion_pct": 0.53,
+     "resumen": "falló el consenso por 9.2 % (1.28 $ frente a 1.41 $), reacción del 2026-12-03",
+     "batio_y_cayo": false
+    },
+    {
+     "fecha": "2026-12-03",
+     "ticker": "ULTA",
+     "empresa": "Ulta Beauty",
+     "cuando": "tras el cierre",
+     "consenso": 5.71,
+     "real": 5.14,
+     "sorpresa": -9.98,
+     "ano_pasado": null,
+     "cap": 27757295600.0,
+     "nota": "consenso 5.71 $",
+     "reaccion_pct": null,
+     "resumen": "falló el consenso por 10.0 % (5.14 $ frente a 5.71 $)",
+     "batio_y_cayo": false
+    },
+    {
+     "fecha": "2026-12-03",
+     "ticker": "IOT",
+     "empresa": "Samsara",
+     "cuando": "tras el cierre",
+     "consenso": 0.03,
+     "real": 0.01,
+     "sorpresa": -66.67,
+     "ano_pasado": null,
+     "cap": 24156215300.0,
+     "nota": "consenso 0.03 $",
+     "reaccion_pct": null,
+     "resumen": "falló el consenso por 66.7 % (0.01 $ frente a 0.03 $)",
+     "batio_y_cayo": false
+    },
+    {
+     "fecha": "2026-12-03",
+     "ticker": "DOCU",
+     "empresa": "DocuSign",
+     "cuando": "tras el cierre",
+     "consenso": 0.53,
+     "real": 0.42,
+     "sorpresa": -20.75,
+     "ano_pasado": null,
+     "cap": 15157788700.0,
+     "nota": "consenso 0.53 $",
+     "reaccion_pct": null,
+     "resumen": "falló el consenso por 20.8 % (0.42 $ frente a 0.53 $)",
+     "batio_y_cayo": false
+    },
+    {
      "fecha": "2026-12-02",
      "ticker": "CRM",
      "empresa": "Salesforce",
@@ -1163,141 +1298,6 @@
      "reaccion_pct": -5.07,
      "resumen": "falló el consenso por 118.8 % (-0.70 $ frente a -0.32 $), reacción del 2026-12-03",
      "batio_y_cayo": false
-    },
-    {
-     "fecha": "2026-12-02",
-     "ticker": "BNS",
-     "empresa": "Bank of Nova Scotia (The)",
-     "cuando": "sin hora confirmada",
-     "consenso": 1.54,
-     "real": 1.54,
-     "sorpresa": 0.0,
-     "ano_pasado": null,
-     "cap": 103153164000.0,
-     "nota": "consenso 1.54 $",
-     "reaccion_pct": -0.14,
-     "resumen": "clavó el consenso por 0.0 % (1.54 $ frente a 1.54 $), reacción del 2026-12-03",
-     "batio_y_cayo": false
-    },
-    {
-     "fecha": "2026-12-01",
-     "ticker": "MRVL",
-     "empresa": "Marvell Technology",
-     "cuando": "sin hora confirmada",
-     "consenso": 0.79,
-     "real": 0.85,
-     "sorpresa": 7.59,
-     "ano_pasado": null,
-     "cap": 135171351000.0,
-     "nota": "consenso 0.79 $",
-     "reaccion_pct": 0.16,
-     "resumen": "batió el consenso por 7.6 % (0.85 $ frente a 0.79 $), reacción del 2026-12-02",
-     "batio_y_cayo": false
-    },
-    {
-     "fecha": "2026-12-01",
-     "ticker": "OKTA",
-     "empresa": "Okta",
-     "cuando": "sin hora confirmada",
-     "consenso": 0.43,
-     "real": 0.7,
-     "sorpresa": 62.79,
-     "ano_pasado": null,
-     "cap": 36771836000.0,
-     "nota": "consenso 0.43 $",
-     "reaccion_pct": 1.97,
-     "resumen": "batió el consenso por 62.8 % (0.70 $ frente a 0.43 $), reacción del 2026-12-02",
-     "batio_y_cayo": false
-    },
-    {
-     "fecha": "2026-12-01",
-     "ticker": "NTAP",
-     "empresa": "NetApp",
-     "cuando": "sin hora confirmada",
-     "consenso": 2.14,
-     "real": 2.35,
-     "sorpresa": 9.81,
-     "ano_pasado": null,
-     "cap": 32747204600.0,
-     "nota": "consenso 2.14 $",
-     "reaccion_pct": -6.78,
-     "resumen": "batió el consenso por 9.8 % (2.35 $ frente a 2.14 $), reacción del 2026-12-02",
-     "batio_y_cayo": true
-    },
-    {
-     "fecha": "2026-12-01",
-     "ticker": "CPRT",
-     "empresa": "Copart",
-     "cuando": "sin hora confirmada",
-     "consenso": 0.4,
-     "real": 0.37,
-     "sorpresa": -7.5,
-     "ano_pasado": null,
-     "cap": 27476371500.0,
-     "nota": "consenso 0.40 $",
-     "reaccion_pct": -1.89,
-     "resumen": "falló el consenso por 7.5 % (0.37 $ frente a 0.40 $), reacción del 2026-12-02",
-     "batio_y_cayo": false
-    },
-    {
-     "fecha": "2026-12-01",
-     "ticker": "TCOM",
-     "empresa": "Trip.com Group Limited",
-     "cuando": "sin hora confirmada",
-     "consenso": 1.07,
-     "real": 1.17,
-     "sorpresa": 9.35,
-     "ano_pasado": null,
-     "cap": 26202034200.0,
-     "nota": "consenso 1.07 $",
-     "reaccion_pct": 0.73,
-     "resumen": "batió el consenso por 9.3 % (1.17 $ frente a 1.07 $), reacción del 2026-12-02",
-     "batio_y_cayo": false
-    },
-    {
-     "fecha": "2026-12-01",
-     "ticker": "MDB",
-     "empresa": "MongoDB",
-     "cuando": "sin hora confirmada",
-     "consenso": 0.08,
-     "real": 0.51,
-     "sorpresa": 537.5,
-     "ano_pasado": null,
-     "cap": 21808265200.0,
-     "nota": "consenso 0.08 $",
-     "reaccion_pct": -19.38,
-     "resumen": "batió el consenso por 537.5 % (0.51 $ frente a 0.08 $), reacción del 2026-12-02",
-     "batio_y_cayo": true
-    },
-    {
-     "fecha": "2026-12-01",
-     "ticker": "CRDO",
-     "empresa": "Credo Technology Group Hol",
-     "cuando": "sin hora confirmada",
-     "consenso": 1.03,
-     "real": 0.86,
-     "sorpresa": -16.5,
-     "ano_pasado": null,
-     "cap": 21242325000.0,
-     "nota": "consenso 1.03 $",
-     "reaccion_pct": -3.42,
-     "resumen": "falló el consenso por 16.5 % (0.86 $ frente a 1.03 $), reacción del 2026-12-02",
-     "batio_y_cayo": false
-    },
-    {
-     "fecha": "2026-11-30",
-     "ticker": "RBRK",
-     "empresa": "Rubrik",
-     "cuando": "sin hora confirmada",
-     "consenso": -0.38,
-     "real": -0.21,
-     "sorpresa": 44.74,
-     "ano_pasado": null,
-     "cap": 21147125800.0,
-     "nota": "consenso -0.38 $",
-     "reaccion_pct": -13.6,
-     "resumen": "batió el consenso por 44.7 % (-0.21 $ frente a -0.38 $), reacción del 2026-12-01",
-     "batio_y_cayo": true
     }
    ],
    "batio_y_cayo": [
@@ -1398,30 +1398,30 @@
   ],
   "niveles": {
    "BTC/USD": {
-    "precio": 52119.01,
-    "ema50": 67736.16,
-    "ema200": 71817.38,
-    "dist_ema50": -23.06,
-    "dist_ema200": -27.43,
+    "precio": 51423.45,
+    "ema50": 67708.88,
+    "ema200": 71810.46,
+    "dist_ema50": -24.05,
+    "dist_ema200": -28.39,
     "max52": 87395.67,
     "min52": 50855.0,
-    "atr": 3262.03,
+    "atr": 3300.95,
     "resistencias": [
      {
       "precio": 58348.7,
       "desde": 57800.19,
       "hasta": 59130.91,
       "toques": 3,
-      "dist_pct": 11.95,
+      "dist_pct": 13.47,
       "tipo": "suelo",
       "hace_velas": 156
      },
      {
       "precio": 65309.25,
-      "desde": 64819.94,
-      "hasta": 65798.55,
+      "desde": 64814.1,
+      "hasta": 65804.39,
       "toques": 2,
-      "dist_pct": 25.31,
+      "dist_pct": 27.0,
       "tipo": "suelo",
       "hace_velas": 250
      }
@@ -1429,10 +1429,10 @@
     "soportes": [
      {
       "precio": 50855.0,
-      "desde": 50365.7,
-      "hasta": 51344.3,
+      "desde": 50359.86,
+      "hasta": 51350.14,
       "toques": 1,
-      "dist_pct": -2.43,
+      "dist_pct": -1.11,
       "tipo": "suelo",
       "extremo": "mínimo 52 sem"
      }
@@ -1444,7 +1444,7 @@
       "desde": 79800.0,
       "hasta": 82850.0,
       "toques": 4,
-      "dist_pct": 56.58,
+      "dist_pct": 58.7,
       "tipo": "los dos",
       "hace_velas": 50
      },
@@ -1453,7 +1453,7 @@
       "desde": 57800.19,
       "hasta": 59130.91,
       "toques": 3,
-      "dist_pct": 11.95,
+      "dist_pct": 13.47,
       "tipo": "suelo",
       "hace_velas": 156
      },
@@ -1462,16 +1462,16 @@
       "desde": 74967.97,
       "hasta": 76264.0,
       "toques": 3,
-      "dist_pct": 45.33,
+      "dist_pct": 47.29,
       "tipo": "los dos",
       "hace_velas": 80
      },
      {
       "precio": 65309.25,
-      "desde": 64819.94,
-      "hasta": 65798.55,
+      "desde": 64814.1,
+      "hasta": 65804.39,
       "toques": 2,
-      "dist_pct": 25.31,
+      "dist_pct": 27.0,
       "tipo": "suelo",
       "hace_velas": 250
      }
@@ -2098,8 +2098,8 @@
      ]
     },
     "titulares": [
-     "Salesforce (CRM) Stock Slides After Q3 Earnings: Buy the Dip? - Nasdaq",
-     "Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates - Yahoo Finance",
+     "META_TITLE_QUOTE - Yahoo Finance",
+     "Salesforce (CRM) Stock Slides After Q3 Earnings: Buy the Dip? - Zacks Investment Research",
      "Salesforce stock sinks 10% on weak earnings and revenue forecast - CNBC",
      "Salesforce Isn’t Worried About AI Disruption. The Market Still Is. - Barron's",
      "Sam Altman Showed Up on Salesforce’s Earnings Call. CRM Stock Still Sank 10% - Yahoo Finance"
@@ -2207,10 +2207,10 @@
      ]
     },
     "titulares": [
-     "Bank of Montreal (TSX:BMO) Could Be 13% Undervalued After Earnings Beat And Dividend Rise - Yahoo Finance",
      "Bank of Montreal Earnings: Solid Results, Apart From Capital Markets Segment - Morningstar",
-     "REG - Bank of Montreal - BMO Q4 2026 Earnings Release - TradingView",
+     "Bank of Montreal (TSX:BMO) Could Be 13% Undervalued After Earnings Beat And Dividend Rise - Yahoo Finance",
      "Bank of Montreal Stock Q4: The Market Is Already Celebrating The Turnaround (NYSE:BMO) - Seeking Alpha",
+     "REG - Bank of Montreal - BMO Q4 2026 Earnings Release - TradingView",
      "Bank Montreal (BMO) Q4 2026 Earnings Call Transcript - The Motley Fool"
     ]
    },
@@ -2318,9 +2318,9 @@
     "titulares": [
      "Is NetApp (NTAP) Still Below Fair Value After Record Earnings And Raised Outlook? - Yahoo Finance",
      "NetApp (NTAP) Q2 2027 Earnings Call Transcript - The Motley Fool",
-     "NetApp Q2 Earnings Call Highlights Higher Outlook and AI Push - TradingView",
      "Why Is NetApp Stock Falling Wednesday? - NetApp (NASDAQ:NTAP) - Benzinga",
-     "NetApp Just Had Its Biggest Quarter Ever. Why Is the Stock Slipping? - 24/7 Wall St."
+     "NetApp Just Had Its Biggest Quarter Ever. Why Is the Stock Slipping? - 24/7 Wall St.",
+     "NetApp: Strong Results, Weak Margins, Unattractive Valuation (NASDAQ:NTAP) - Seeking Alpha"
     ]
    },
    {
@@ -2425,11 +2425,11 @@
      ]
     },
     "titulares": [
-     "MongoDB (MDB) Stock Fair Value Falls After Slower Customer Adds And Cautious Guidance - Yahoo Finance",
-     "Should You Invest in MongoDB Stock After Its Q3 Earnings Beat? - Nasdaq",
      "MongoDB Earnings Beat But Stock Slides. Here's Why. - Investor's Business Daily",
+     "Should You Invest in MongoDB Stock After Its Q3 Earnings Beat? - Nasdaq",
      "MongoDB Crashes Again, Down 35% in 6 Months: This Sell Side Firm Says 70% Gains Lie Ahead After Latest Revisions - 24/7 Wall St.",
-     "MongoDB: I Was Wrong (Rating Downgrade) (NASDAQ:MDB) - Seeking Alpha"
+     "MongoDB: I Was Wrong (Rating Downgrade) (NASDAQ:MDB) - Seeking Alpha",
+     "MongoDB Stock: Beats Expectations and Raised Guidance but Is Still Sinking. - Barron's"
     ]
    },
    {
@@ -2536,9 +2536,9 @@
     "titulares": [
      "Rubrik (RBRK) Stock Jumps 12.6% Today - 24/7 Wall St.",
      "Rubrik (NYSE:RBRK): Buy, Sell or Hold? - Cantech Letter",
-     "Why Guidance From Rubrik (NYSE:RBRK) Spooked Security Software Investors - kalkine.com",
-     "The quarterly net loss narrowed to $48.7M at Rubrik (RBRK) as revenue rose. - Stock Titan",
-     "Rubrik Drops Nearly 20% in a Month: One Pro Says 40% Gains Coming as Multiple Post-Earnings Readjustments Arrive - 24/7 Wall St."
+     "Why Rubrik (NYSE:RBRK) Plunged on the NYSE Composite: A Soft Revenue Guide and a CIBC Downgrade - kalkine.com",
+     "Key facts: Rubrik Revenue, ARR Up 32%; Shares Fall on FY2028 Slowdown - TradingView",
+     "The quarterly net loss narrowed to $48.7M at Rubrik (RBRK) as revenue rose. - Stock Titan"
     ]
    }
   ],
@@ -2549,19 +2549,19 @@
      "etiqueta": "Neutral"
     },
     "ayer": {
-     "valor": 32,
-     "etiqueta": "Miedo"
+     "valor": 47,
+     "etiqueta": "Neutral"
     },
     "semana": {
-     "valor": 21,
-     "etiqueta": "Miedo extremo"
+     "valor": 29,
+     "etiqueta": "Miedo"
     },
     "mes": {
-     "valor": 24,
-     "etiqueta": "Miedo extremo"
+     "valor": 34,
+     "etiqueta": "Miedo"
     },
     "ano": {
-     "valor": 25,
+     "valor": 36,
      "etiqueta": "Miedo"
     },
     "fuente": "CNN",
@@ -2686,7 +2686,7 @@
     }
    ],
    "btc": {
-    "ahora": 3.86,
+    "ahora": 4.02,
     "ayer": 4.06,
     "semana": 3.0,
     "fecha": "2026-12-03",
@@ -2785,8 +2785,8 @@
     },
     "resultados": null,
     "titulares": [
-     "Warren Buffett's Demise May Have Implications For Coca-Cola Stock - TalkMarkets - Howl.Link",
      "Coca-Cola's Yield Fell to 2.3% After Its 39% Rally. Here's Why Income Investors Shouldn't Give Up on It. - Yahoo Finance",
+     "Warren Buffett's Demise May Have Implications For Coca-Cola Stock - TalkMarkets - Howl.Link",
      "Jim Cramer: Coca-Cola Is “the Only Safety Stock That’s Still Safe” - 24/7 Wall St.",
      "Michael Burry Just Announced He Is Betting Against Blue-Chip Coca-Cola Stock. Here’s Why. - Barchart.com",
      "Coca-Cola stock sale disclosed by Debbie Dingell - Investing.com"
@@ -3000,11 +3000,11 @@
     },
     "resultados": null,
     "titulares": [
+     "Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push - Yahoo Finance",
      "Why is Apple (AAPL) One of the Most Favored Dow Jones Names for Hedge Funds? - Yahoo Finance",
      "Apple (NASDAQ:AAPL) Stock: OpenAI Trade Secrets Fight Grows as Shares Ease Back - Kalkine",
-     "If You Invested $100 In Apple Stock 10 Years Ago, You Would Have This Much Today - Benzinga",
-     "Apple (AAPL) legal chief Jennifer Newstead sold 2,398 shares at $350.93 each under a trading plan. - Stock Titan",
-     "Apple: The Most Expensive Safe Haven In Big Tech - Seeking Alpha"
+     "Apple (AAPL): New Buy Recommendation for This Technology Giant - The Globe and Mail",
+     "Safe Stocks No More: Why Michael Burry Is Shorting Apple Stock Here - Barchart.com"
     ]
    },
    {
@@ -3123,8 +3123,8 @@
      "Microsoft (MSFT) Stock Sinks As Market Gains: What You Should Know - Yahoo Finance",
      "Microsoft Stock (MSFT) Falls 2.0% as NSA Warning Hits Tech (Dec 3) - Gotrade",
      "Microsoft Stock At Risk Of Giving Up Gains Amid Potential 'AI Winter'. Is Microsoft A Sell Now? - Investor's Business Daily",
-     "Why is Microsoft stock sliding today? - Investing.com",
-     "Could Microsoft Stock Fall To $340 In A Year? - Trefis"
+     "Could Microsoft Stock Fall To $340 In A Year? - Trefis",
+     "Why is Microsoft stock sliding today? - Investing.com"
     ]
    },
    {
@@ -3238,9 +3238,9 @@
     "resultados": null,
     "titulares": [
      "Alphabet Stock (GOOGL) Looks Attractive Heading into 2027 - Yahoo Finance",
-     "Alphabet: Gemini 4 Neon Makes The Bull Case More Concrete (Rating Upgrade) - Seeking Alpha",
+     "MS and Jefferies Support Alphabet as Google-SpaceX Deal Revives GOOG Stock - FXLeaders",
+     "Google releases Pillowfort, an AI tool for building 2D and 3D games - Seeking Alpha",
      "Google's Biggest Growth Opportunity May Surprise Investors - TradingView",
-     "MS and Jefferies Back Alphabet as Google-SpaceX Deal Revives GOOG Stock - FXLeaders",
      "Alphabet Stock Forecast: AI Spending Weighs on GOOGL - www.equiti.com"
     ]
    },
@@ -3344,11 +3344,11 @@
     },
     "resultados": null,
     "titulares": [
-     "META_TITLE_QUOTE - Yahoo Finance",
      "Amazon.com, Inc. (AMZN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
      "Amazon Introduces Its New Inference Chip to the World. What This Means for AMZN Stock. - Barchart.com",
-     "Amazon.com (NASDAQ:AMZN) Stock Falls 1.4% After Insider Selling - MarketBeat",
-     "Amazon banning AI toys that discuss dangerous and inappropriate topics with children (AMZN:NASDAQ) - Seeking Alpha"
+     "Amazon (AMZN) Stock May Be A Bargain After $13B AI Notes Sale - Yahoo Finance",
+     "Amazon Stock Rises: What's Going On? - Benzinga",
+     "Why AWS, not Prime packages, could power Amazon stock in 2027 - شبكة تواصل الإخبارية"
     ]
    },
    {
@@ -3465,8 +3465,8 @@
     },
     "titulares": [
      "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why - Yahoo Finance",
-     "Meta Stock Moves Lower: What's Going On? - Benzinga",
      "Meta Stock Could Post Only Its 3rd Full-Year Loss as a Public Company. History Says What Came Next. - The Motley Fool",
+     "Meta Stock Moves Lower: What's Going On? - Benzinga",
      "1 Stat That Makes Meta Platforms Hard to Ignore This December - Nasdaq",
      "Why is Meta Platforms stock sliding today? - Investing.com"
     ]
@@ -3692,10 +3692,10 @@
     "resultados": null,
     "titulares": [
      "Intel (INTC) Stock May Trade At A Discount After Foundry Backup Talks - Yahoo Finance",
-     "Intel CFO says some foundry clients considering equity investment (INTC:NASDAQ) - Seeking Alpha",
+     "Intel Stock $60: INTC After Report of Tesla Chip Talks - FinanceFeeds",
      "INTC Stock Could Win as Tesla Reportedly Looks to Intel for AI Chip Help - Barchart.com",
-     "Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027? - 24/7 Wall St.",
-     "Why Is Intel Stock Dropping Today? - Nasdaq"
+     "Intel CFO says some foundry clients considering equity investment (INTC:NASDAQ) - Seeking Alpha",
+     "Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027? - 24/7 Wall St."
     ]
    }
   ],
