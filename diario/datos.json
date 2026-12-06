@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T07:04:59+00:00",
+ "generado": "2026-12-06T07:04:55+00:00",
  "universo": [
   {
    "simbolo": "SPX",
@@ -234,7 +234,7 @@
    "precio": 104.9000015258789,
    "cambio_pct": -0.13328197679760567,
    "cierre_previo": 105.04000091552734,
-   "maximo_52": 105.308,
+   "maximo_52": 105.31,
    "minimo_52": 95.55,
    "fecha": "2026-12-04",
    "fuente": "Yahoo"
@@ -268,24 +268,26 @@
    "contrato": "GCG27.CMX"
   },
   "PLATA": {
-   "precio": 45.68299865722656,
-   "cambio_pct": -0.5291121313871994,
-   "cierre_previo": 45.92599868774414,
+   "precio": 46.12300109863281,
+   "cambio_pct": -0.5605465898787076,
+   "cierre_previo": 46.382999420166016,
    "maximo_52": 121.3,
    "minimo_52": 40.052,
    "fecha": "2026-12-04",
    "fuente": "Yahoo",
-   "contrato": "SIZ26.CMX"
+   "nota": "cambio de contrato: calculado en SIH27.CMX",
+   "contrato": "SIH27.CMX"
   },
   "COBRE": {
-   "precio": 5.578000068664551,
-   "cambio_pct": -0.7119964691303493,
-   "cierre_previo": 5.618000030517578,
+   "precio": 5.6554999351501465,
+   "cambio_pct": -0.7023081832390865,
+   "cierre_previo": 5.695499897003174,
    "maximo_52": 6.83,
    "minimo_52": 5.21,
    "fecha": "2026-12-04",
    "fuente": "Yahoo",
-   "contrato": "HGZ26.CMX"
+   "nota": "cambio de contrato: calculado en HGH27.CMX",
+   "contrato": "HGH27.CMX"
   },
   "WTI": {
    "precio": 83.1500015258789,
@@ -516,118 +518,123 @@
    "fecha": "2026-12-04"
   },
   "EUR/USD": {
-   "precio": 1.08276,
-   "cambio_pct": -0.028622342,
-   "cierre_previo": 1.08307,
+   "precio": 1.08313,
+   "cambio_pct": 0.017544832,
+   "cierre_previo": 1.08294,
    "maximo_52": 1.20656,
    "minimo_52": 1.07904,
-   "fecha": "2026-12-05"
+   "fecha": "2026-12-06"
   },
   "USD/JPY": {
-   "precio": 160.69809,
-   "cambio_pct": 0.013156834,
-   "cierre_previo": 160.67695,
+   "precio": 160.69818,
+   "cambio_pct": 0.0025140929,
+   "cierre_previo": 160.69414,
    "maximo_52": 164.08805,
    "minimo_52": 152.0463,
-   "fecha": "2026-12-05"
+   "fecha": "2026-12-06"
   },
   "USD/CNY": {
-   "precio": 6.66467,
-   "cambio_pct": -0.039446253,
-   "cierre_previo": 6.6673,
+   "precio": 6.67014,
+   "cambio_pct": 0.0047977307,
+   "cierre_previo": 6.66982,
    "maximo_52": 7.07913,
    "minimo_52": 6.62334,
-   "fecha": "2026-12-05"
+   "fecha": "2026-12-06"
   },
   "BTC/USD": {
-   "precio": 44926.77,
-   "cambio_pct": -1.25985,
-   "cierre_previo": 45500.0,
+   "precio": 43569.46,
+   "cambio_pct": 1.13919,
+   "cierre_previo": 43078.71,
    "maximo_52": 97924.49,
-   "minimo_52": 42000.0,
-   "fecha": "2026-12-05"
+   "minimo_52": 40832.87,
+   "fecha": "2026-12-06"
   }
  },
  "titulares": [
   {
    "fuente": "Economia",
-   "titular": "Japan weighs $18.8 billion annual household support program - Nikkei",
-   "fecha": "2026-12-05 06:10:38"
+   "titular": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+   "fecha": "2026-12-06 06:24:15"
   },
   {
    "fuente": "Economia",
-   "titular": "Trump appoints UN ambassador Mike Waltz as White House press secretary",
-   "fecha": "2026-12-05 05:30:48"
+   "titular": "Putin unlikely to consider Ukraine peace deal before spring, CIA chief says",
+   "fecha": "2026-12-06 05:08:41"
   },
   {
    "fuente": "Economia",
-   "titular": "Japan eyes household support programme of up to $18.8 billion a year, Nikkei says",
-   "fecha": "2026-12-05 03:12:21"
+   "titular": "Hegseth urges Japan to boost defense spending ahead of security review",
+   "fecha": "2026-12-06 04:20:41"
   },
   {
    "fuente": "Economia",
-   "titular": "Trump backs Nvidia’s Jensen Huang despite bipartisan grilling",
-   "fecha": "2026-12-05 02:36:22"
+   "titular": "U.S. blockade could wipe out Iran’s oil revenue by year-end, CIA chief says",
+   "fecha": "2026-12-06 03:41:20"
   },
   {
    "fuente": "Economia",
-   "titular": "Is the global power gridlock easing?",
-   "fecha": "2026-12-05 00:20:16"
+   "titular": "Pentagon seeks $45bn to replenish munitions as Hegseth pushes $1.5T budget",
+   "fecha": "2026-12-06 01:07:21"
   },
   {
    "fuente": "Economia",
-   "titular": "Fed interest rate outlook set to test US stocks’ fragile rebound",
-   "fecha": "2026-12-04 23:36:22"
+   "titular": "Downed U.S. F-16 believed hit by American jet, magazine says; Iran denies role",
+   "fecha": "2026-12-05 22:59:10"
   },
   {
    "fuente": "Economia",
-   "titular": "U.S. fighter jet crashes near Strait of Hormuz, pilot rescued - WSJ",
-   "fecha": "2026-12-04 23:26:11"
+   "titular": "Italy’s Meloni plans 2.5 bln energy aid package before 2027 election",
+   "fecha": "2026-12-05 21:13:37"
   },
   {
    "fuente": "Economia",
-   "titular": "US suffers surprise job losses in November, but labor market not unraveling",
-   "fecha": "2026-12-04 23:18:45"
+   "titular": "Barclays lists 10 U.S. policy wildcards for 2027",
+   "fecha": "2026-12-05 21:02:32"
   },
   {
    "fuente": "Mercados",
-   "titular": "TSMC says it has not increased investment in Arizona factory",
-   "fecha": "2026-12-05 06:36:18"
+   "titular": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era",
+   "fecha": "2026-12-06 05:06:17"
   },
   {
    "fuente": "Mercados",
-   "titular": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
-   "fecha": "2026-12-05 03:06:22"
+   "titular": "Is the tech sell-off creating buying opportunities? UBS highlights key risks",
+   "fecha": "2026-12-06 03:01:15"
   },
   {
    "fuente": "Mercados",
-   "titular": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
-   "fecha": "2026-12-05 02:42:19"
+   "titular": "China’s leading fund managers diversify beyond AI after sharp tech selloff",
+   "fecha": "2026-12-06 01:43:35"
   },
   {
    "fuente": "Mercados",
-   "titular": "Huang’s ’I don’t recall’ testimony offers legal cover but angers Congress",
-   "fecha": "2026-12-05 02:30:25"
+   "titular": "US defense chief presses for massive Pentagon spending boost",
+   "fecha": "2026-12-06 00:30:21"
   },
   {
    "fuente": "Mercados",
-   "titular": "Takeaways from Nvidia CEO Huang’s US House testimony",
-   "fecha": "2026-12-05 02:18:36"
+   "titular": "These 4 drivers will support European stocks in 2027: HSBC",
+   "fecha": "2026-12-05 23:58:47"
   },
   {
    "fuente": "Mercados",
-   "titular": "Militants attack Barrick gold mine in Pakistan, take foreign hostages",
-   "fecha": "2026-12-05 01:48:22"
+   "titular": "Australian, South African nationals among eight killed in Pakistan’s Barrick’s gold mine attack",
+   "fecha": "2026-12-05 22:54:37"
   },
   {
    "fuente": "Mercados",
-   "titular": "China-linked hackers used AI to breach US agencies, NYT reports",
-   "fecha": "2026-12-05 01:13:12"
+   "titular": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+   "fecha": "2026-12-05 18:48:24"
   },
   {
    "fuente": "Mercados",
-   "titular": "Nvidia’s Huang to appear before US House intelligence panel on December 10",
-   "fecha": "2026-12-05 01:06:24"
+   "titular": "Anthropic and OpenAI say AI models found encryption flaws",
+   "fecha": "2026-12-05 18:17:44"
+  },
+  {
+   "fuente": "Divisas",
+   "titular": "Bitcoin down 13.8% at $41,399",
+   "fecha": "2026-12-05 13:18:22"
   },
   {
    "fuente": "Divisas",
@@ -663,11 +670,6 @@
    "fuente": "Divisas",
    "titular": "U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids",
    "fecha": "2026-12-03 13:36:34"
-  },
-  {
-   "fuente": "Divisas",
-   "titular": "Sterling today: Pound falls to lowest since April 2025 as dollar firms",
-   "fecha": "2026-12-03 09:44:09"
   },
   {
    "fuente": "Materias",
@@ -711,6 +713,26 @@
   },
   {
    "fuente": "Cripto",
+   "titular": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market",
+   "fecha": "2026-12-06 05:34:07"
+  },
+  {
+   "fuente": "Cripto",
+   "titular": "Bitcoin trims losses to trade 5% lower after quantum computing fears spark selloff",
+   "fecha": "2026-12-05 22:40:58"
+  },
+  {
+   "fuente": "Cripto",
+   "titular": "Binance to move cold-wallet assets, commits $10 mln to quantum security",
+   "fecha": "2026-12-05 11:18:16"
+  },
+  {
+   "fuente": "Cripto",
+   "titular": "EOS Falls 14% In Rout",
+   "fecha": "2026-12-05 10:02:58"
+  },
+  {
+   "fuente": "Cripto",
    "titular": "Cardano Falls 11% In Selloff",
    "fecha": "2026-12-04 22:48:00"
   },
@@ -730,24 +752,9 @@
    "fecha": "2026-12-04 22:00:54"
   },
   {
-   "fuente": "Cripto",
-   "titular": "Bitcoin Falls 10% In Selloff",
-   "fecha": "2026-12-04 21:12:02"
-  },
-  {
-   "fuente": "Cripto",
-   "titular": "XRP Falls 10% In Bearish Trade",
-   "fecha": "2026-12-04 20:05:04"
-  },
-  {
-   "fuente": "Cripto",
-   "titular": "Apertum Announces Tether Gold and Payment Initiatives as $APTM Rallies Over 10%",
-   "fecha": "2026-12-04 18:09:02"
-  },
-  {
-   "fuente": "Cripto",
-   "titular": "Bitcoin dips $50,000",
-   "fecha": "2026-12-04 18:04:02"
+   "fuente": "CNBC mercados",
+   "titular": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+   "fecha": "Sat, 05 Dec 2026 16:58:33 GMT"
   },
   {
    "fuente": "CNBC mercados",
@@ -785,9 +792,9 @@
    "fecha": "Thu, 03 Dec 2026 12:00:01 GMT"
   },
   {
-   "fuente": "CNBC mercados",
-   "titular": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-   "fecha": "Wed, 02 Dec 2026 01:10:27 GMT"
+   "fuente": "CNBC economia",
+   "titular": "AI is changing the labor market — even if it’s not killing jobs",
+   "fecha": "Sat, 05 Dec 2026 13:00:01 GMT"
   },
   {
    "fuente": "CNBC economia",
@@ -823,11 +830,6 @@
    "fuente": "CNBC economia",
    "titular": "Private companies added 76,000 jobs in November, close to expectations",
    "fecha": "Wed, 02 Dec 2026 15:25:52 GMT"
-  },
-  {
-   "fuente": "CNBC economia",
-   "titular": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-   "fecha": "Wed, 02 Dec 2026 09:18:21 GMT"
   }
  ],
  "fallos": [
@@ -1396,46 +1398,46 @@
     "nivel": "rojo",
     "que": "Fed - decisión de tipos + dot plot",
     "nota": "de las que mueven de verdad",
-    "dias": 4
+    "dias": 3
    }
   ],
   "niveles": {
    "BTC/USD": {
-    "precio": 44881.38,
-    "ema50": 66590.57,
-    "ema200": 71411.38,
-    "dist_ema50": -32.6,
-    "dist_ema200": -37.15,
+    "precio": 43581.71,
+    "ema50": 65620.33,
+    "ema200": 71302.39,
+    "dist_ema50": -33.59,
+    "dist_ema200": -38.88,
     "max52": 87395.67,
-    "min52": 42000.0,
-    "atr": 3737.84,
+    "min52": 40832.87,
+    "atr": 3807.4,
     "resistencias": [
      {
       "precio": 58348.7,
       "desde": 57800.19,
       "hasta": 59130.91,
       "toques": 3,
-      "dist_pct": 30.01,
+      "dist_pct": 33.88,
       "tipo": "suelo",
-      "hace_velas": 157
+      "hace_velas": 158
      },
      {
       "precio": 65309.25,
-      "desde": 64748.57,
-      "hasta": 65869.92,
+      "desde": 64738.13,
+      "hasta": 65880.36,
       "toques": 2,
-      "dist_pct": 45.52,
+      "dist_pct": 49.85,
       "tipo": "suelo",
-      "hace_velas": 251
+      "hace_velas": 252
      }
     ],
     "soportes": [
      {
-      "precio": 42000.0,
-      "desde": 41439.32,
-      "hasta": 42560.68,
+      "precio": 40832.87,
+      "desde": 40261.76,
+      "hasta": 41403.98,
       "toques": 1,
-      "dist_pct": -6.42,
+      "dist_pct": -6.31,
       "tipo": "suelo",
       "extremo": "mínimo 52 sem"
      }
@@ -1447,36 +1449,36 @@
       "desde": 57800.19,
       "hasta": 59130.91,
       "toques": 3,
-      "dist_pct": 30.01,
+      "dist_pct": 33.88,
       "tipo": "suelo",
-      "hace_velas": 157
+      "hace_velas": 158
      },
      {
       "precio": 82209.62,
       "desde": 81478.87,
       "hasta": 82850.0,
       "toques": 3,
-      "dist_pct": 83.17,
+      "dist_pct": 88.63,
       "tipo": "techo",
-      "hace_velas": 93
+      "hace_velas": 94
      },
      {
       "precio": 65309.25,
-      "desde": 64748.57,
-      "hasta": 65869.92,
+      "desde": 64738.13,
+      "hasta": 65880.36,
       "toques": 2,
-      "dist_pct": 45.52,
+      "dist_pct": 49.85,
       "tipo": "suelo",
-      "hace_velas": 251
+      "hace_velas": 252
      },
      {
       "precio": 75483.99,
-      "desde": 74923.31,
-      "hasta": 76044.66,
+      "desde": 74912.87,
+      "hasta": 76055.1,
       "toques": 2,
-      "dist_pct": 68.19,
+      "dist_pct": 73.2,
       "tipo": "los dos",
-      "hace_velas": 81
+      "hace_velas": 82
      }
     ]
    },
@@ -2111,11 +2113,11 @@
      ]
     },
     "titulares": [
-     "Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates - Yahoo Finance",
-     "Salesforce Isn’t Worried About AI Disruption. The Market Still Is. - Barron's",
-     "Salesforce (CRM) Stock Slides After Q3 Earnings: Buy the Dip? - Zacks Investment Research",
-     "Sam Altman Showed Up on Salesforce’s Earnings Call. CRM Stock Still Sank 10% - 24/7 Wall St.",
-     "Salesforce Guidance Revives Debate Over Organic Growth Amid Acquisitions - Investor's Business Daily"
+     "Salesforce’s Revenue Grew 13%, but Its Stock Is Down 30% This Year. One CNBC Trader Is Buying - Yahoo Finance",
+     "Has Salesforce (CRM) Fallen Far Enough On Earnings Value? - Simply Wall St",
+     "Should Salesforce Stock Be in Your Portfolio Post Solid Q3 Earnings? - Zacks Investment Research",
+     "Salesforce: Agentic AI Powerhouse Priced At 11x Forward Earnings (NYSE:CRM) - Seeking Alpha",
+     "CMB International Securities Reaffirms Their Buy Rating on Salesforce (CRM) - The Globe and Mail"
     ]
    },
    {
@@ -2220,11 +2222,11 @@
      ]
     },
     "titulares": [
-     "Big Six banks have mixed quarter, with RBC and TD reporting rare earnings miss - The Globe and Mail",
-     "BMO: Bank of Montreal sets market-linked notes tied to three ETFs - Quantisnow",
-     "Scotiabank vs. BMO: Which Canadian Bank Stock Is the Better Retirement Income Buy? - The Motley Fool Canada",
+     "Scotiabank vs. BMO: Which Canadian Bank Stock Is the Better Retirement Income Buy? - The Globe and Mail",
+     "BMO: SEC Form FWP filed by Bank Of Montreal - Quantisnow",
      "Why Bank of Montreal (TSX:BMO) Shares Rose After Higher Fourth-Quarter Profit and Lower Loan-Loss Provisions - kalkine.ca",
-     "BMO: SEC Form FWP filed by Bank Of Montreal - Quantisnow"
+     "Bank Of Montreal (NYSE:BMO) Stock Gets Downgrade from Wall Street Zen - MarketBeat",
+     "BMO: Bank of Montreal sets market-linked notes tied to three ETFs - Quantisnow"
     ]
    },
    {
@@ -2320,11 +2322,11 @@
      ]
     },
     "titulares": [
-     "NetApp Q2 Earnings Call Highlights Higher Outlook and AI Push - Nasdaq",
+     "Should You Be Adding NetApp (NASDAQ:NTAP) To Your Watchlist Today? - Moomoo",
      "NetApp (NTAP) Posts Record Q2 Revenue As AI Demand Squeezes Margins - Simply Wall St",
-     "NetApp (NASDAQ:NTAP) Advances AI Storage Strategy With Record Performance - Kalkine Media",
-     "Earnings Beat: Here's What NetApp, Inc. (NASDAQ:NTAP) Analysts Are Forecasting For This Year - Simply Wall St",
-     "Should You Be Adding NetApp (NASDAQ:NTAP) To Your Watchlist Today? - Moomoo"
+     "NetApp, Inc. (NTAP) Stock Forecasts - Yahoo Finance",
+     "Stock Market Review: Nasdaq Slashes Weekly Gains On Nvidia, OpenAI Reports; Cybersecurity Strong - Investor's Business Daily",
+     "Western Digital's Cash Flow Margin Tops 30%: Can It Stay Strong? - TradingView"
     ]
    },
    {
@@ -2429,11 +2431,11 @@
      ]
     },
     "titulares": [
-     "Should You Invest in MongoDB Stock After Its Q3 Earnings Beat? - Nasdaq",
+     "What Should MongoDB Stock Holders Take From This Quarter? - Trefis",
+     "Buy 5 AI-Driven Growth Stocks for December Despite Volatile AI Trade - Nasdaq",
      "Snowflake Dropped More Than 7% Over 3 Months: This Wall Street Pro Says 60% Returns In Order After Post-Earnings Reconciliation - 24/7 Wall St.",
-     "MongoDB Crashes Again, Down 35% in 6 Months: This Sell Side Firm Says 70% Gains Lie Ahead After Latest Revisions - Yahoo Finance",
-     "MongoDB: I Was Wrong (Rating Downgrade) (NASDAQ:MDB) - Seeking Alpha",
-     "MongoDB Falls 12% Despite Earnings Beat and Raised Outlook - TradingView"
+     "62% Upside for Snowflake? Mizuho Thinks So, and Here’s How - TIKR.com",
+     "MongoDB (NASDAQ:MDB) Surges as Atlas Strength Powers a Bigger Full-Year Outlook - Kalkine Media"
     ]
    },
    {
@@ -2538,11 +2540,11 @@
      ]
     },
     "titulares": [
-     "Rubrik, Inc. (RBRK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
      "Why Is Rubrik (RBRK) Stock Going Up? - Trefis",
-     "RBRK: Lightspeed proposes to sell 4,544 Rubrik Class A shares - Quantisnow",
      "Cybersecurity Stock Rubrik Has Nearly Quadrupled Since Its IPO. Could It Still Make You a Millionaire? - Yahoo Finance",
-     "Rubrik (NYSE:RBRK): Buy, Sell or Hold? - Cantech Letter"
+     "RBRK: Lightspeed proposes to sell 4,544 Rubrik Class A shares - Quantisnow",
+     "Rubrik (RBRK) Stock Looks Reasonable With Cash Flow Support - Yahoo Finance Singapore",
+     "Rubrik (NYSE:RBRK) Stock Bumped Up to \"Buy\" by Wall Street Zen - MarketBeat"
     ]
    }
   ],
@@ -2576,24 +2578,24 @@
    },
    "cripto": {
     "ahora": {
-     "valor": 9,
+     "valor": 8,
      "etiqueta": "Miedo extremo"
     },
     "ayer": {
-     "valor": 6,
+     "valor": 9,
      "etiqueta": "Miedo extremo"
     },
     "semana": {
-     "valor": 10,
+     "valor": 11,
      "etiqueta": "Miedo extremo"
     },
     "dos_semanas": {
-     "valor": 12,
+     "valor": 11,
      "etiqueta": "Miedo extremo"
     },
     "mes": {
-     "valor": 50,
-     "etiqueta": "Neutral"
+     "valor": 28,
+     "etiqueta": "Miedo"
     },
     "fuente": "alternative.me"
    }
@@ -2690,10 +2692,10 @@
     }
    ],
    "btc": {
-    "ahora": 2.58,
-    "ayer": 3.62,
-    "semana": 3.06,
-    "fecha": "2026-12-04",
+    "ahora": 2.31,
+    "ayer": 2.39,
+    "semana": 3.11,
+    "fecha": "2026-12-05",
     "fuente": "OKX"
    }
   },
@@ -2791,9 +2793,9 @@
     "titulares": [
      "Coca-Cola (KO) After The Regal Deal Still Looks Slightly Undervalued - Yahoo Finance",
      "What Will Decide Coca-Cola Stock Over The Next Six Months? - Trefis",
-     "Can Affordable Packaging and New Products Drive Growth Beyond Coca-Cola’s (KO) Core Soft Drinks Business? - Yahoo Finance",
-     "Coca-Cola Has Beaten PepsiCo by About 37 Points in 2026. Here's the One I Think Is the Better Buy Now. - The Motley Fool",
-     "Rep. Debbie Dingell Sells Coca-Cola Stake, Selling Up To $50,000 Of KO - Benzinga"
+     "Coca-Cola Is Up 34% in a Year. Deutsche Bank Says That’s Enough - TIKR.com",
+     "4 Dividend Stocks With Higher Yields Than Coca-Cola - The Motley Fool",
+     "Can Affordable Packaging and New Products Drive Growth Beyond Coca-Cola’s (KO) Core Soft Drinks Business? - Yahoo Finance"
     ]
    },
    {
@@ -2897,10 +2899,10 @@
     "resultados": null,
     "titulares": [
      "NVDA Stock Drops After-Hours: Nvidia’s Jensen Huang On Another Capitol Hill Hot Seat Next Week - Yahoo Finance",
-     "Prediction: Nvidia Will Be a $5 Trillion Company Again. Here's When I Think It'll Happen. - Nasdaq",
-     "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts - Reuters",
-     "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up? - The Motley Fool",
-     "Nvidia Stock Extends Losses as Lawmakers Release Huang’s House Testimony - Barron's"
+     "'It Would Be Precisely the Wrong Person Today,' Jensen Huang Just Sent Nvidia Shareholders a Message About Who Runs the Company After Him. The Stock Lost More Than $1 Trillion While He Was Gone - 24/7 Wall St.",
+     "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up? - Nasdaq",
+     "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do - The Motley Fool",
+     "Nvidia Stock At Risk as Polymarket Traders Bet on Jensen Huang Leaving Again - Benzinga"
     ]
    },
    {
@@ -3004,11 +3006,11 @@
     },
     "resultados": null,
     "titulares": [
-     "Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push - Yahoo Finance",
+     "Siri, Buy Me an iPhone: What Apple’s Bet on AI Commerce Means for AAPL Stock - Barchart.com",
      "Apple (AAPL) Stock Forum and Discussion - Moomoo",
-     "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar. - The Motley Fool",
-     "Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo Finance",
-     "Apple (AAPL): New Buy Recommendation for This Technology Giant - The Globe and Mail"
+     "Prediction: Apple Stock Will Be Worth This Much by the End of 2027 - The Motley Fool",
+     "APPLE INC (AAPL-USD.SW) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+     "Apple Stock Price Prediction: As Cook Ends 15-Year Tenure, Can Ternus Lead AAPL to New Highs? - TradingKey"
     ]
    },
    {
@@ -3114,11 +3116,11 @@
      "estimada": true
     },
     "titulares": [
-     "Microsoft Corporation (MSFT) stock price, news, quote and history - Yahoo Finance Singapore",
+     "Microsoft Corporation (MSFT) stock price, news, quote and history - Yahoo Finance UK",
+     "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do - The Motley Fool",
      "Microsoft Stock Plunges: What's Going On? - Benzinga",
-     "Microsoft Stock Was Dodging the AI Selloff. Not Anymore. - Barron's",
-     "Why is Microsoft stock sliding today? - Investing.com",
-     "Microsoft’s (MSFT) Cloud Momentum Appears Priced In for 2027 - Yahoo Finance"
+     "Microsoft Stock Just Had Its Worst Week Since March 2020 - 24/7 Wall St.",
+     "Microsoft Stock Was Dodging the AI Selloff. Not Anymore. - Barron's"
     ]
    },
    {
@@ -3222,10 +3224,10 @@
     "resultados": null,
     "titulares": [
      "Alphabet (GOOGL) Stock Quotes, Company News And Chart Analysis - Investor's Business Daily",
-     "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity? - Nasdaq",
-     "Alphabet: The Market Still Prices A Search Company That No Longer Exists (NASDAQ:GOOGL) - Seeking Alpha",
-     "Alphabet Stocks Edge Lower as Google Pushes TPUs Through More Partners - TradingView",
-     "Alphabet Stock Is 29% Off Its High as Waymo Eyes a $140 Billion Valuation - 24/7 Wall St."
+     "Alphabet Stocks Edge Lower as Google Pushes TPUs Through More Partners - Yahoo Finance",
+     "GOOG Stock $286: Alphabet Holds as OpenAI Report Hits Chips - FinanceFeeds",
+     "Alphabet Inc-CL C (NASDAQ:GOOG): A Growth-at-a-Reasonable-Price Candidate - ChartMill",
+     "Alphabet: The Market Still Prices A Search Company That No Longer Exists (NASDAQ:GOOGL) - Seeking Alpha"
     ]
    },
    {
@@ -3329,10 +3331,10 @@
     "resultados": null,
     "titulares": [
      "How to Play AMZN Stock as Amazon Rolls Out Project C2 - Barchart.com",
-     "Amazon.com, Inc. (AMZN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "$1,000 Invested in Amazon at Its IPO Is Worth This Much Today - Yahoo Finance",
-     "Amazon e-commerce exports from India reach $27B (AMZN:NASDAQ) - Seeking Alpha",
-     "Amazon.com (NASDAQ:AMZN) Stock Falls 1.6% After Insider Selling - MarketBeat"
+     "Amazon (AMZN) Stock Looks Undervalued Following Its 73% Three Year Run - Simply Wall St",
+     "Amazon vs. Alphabet: Which Is the Better AI Stock to Own for the Next 10 Years? - Yahoo Finance",
+     "Amazon Tokenized Stock (Robinhood) price today, AMZN to USD live price, marketcap and chart - CoinMarketCap",
+     "Amazon e-commerce exports from India reach $27B (AMZN:NASDAQ) - Seeking Alpha"
     ]
    },
    {
@@ -3438,11 +3440,11 @@
      "estimada": true
     },
     "titulares": [
-     "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why - Yahoo Finance",
-     "Meta Platforms (META) Stock Quotes, Company News And Chart Analysis - Investor's Business Daily",
-     "Prediction: Meta Platforms Will Hit $10 Trillion by 2036 - The Motley Fool",
-     "Meta Stock Moves Lower: What's Going On? - Benzinga",
-     "1 Stat That Makes Meta Platforms Hard to Ignore This December - Nasdaq"
+     "Meta Platforms Has Been Dead Money This Year. Here's Why You Should Buy the Dip. - Yahoo Finance",
+     "Meta Platforms (NASDAQ:META) Fits the GARP Growth-at-a-Reasonable-Price Profile - ChartMill",
+     "How To Protect Meta Stock Gains In Your Savings - Trefis",
+     "Is Meta Platforms (META) Reasonable After Its Multibillion AI Push? - Yahoo Finance",
+     "Meta Platforms stock price target held at $880 by Barclays on AI revenue outlook - Investing.com"
     ]
    },
    {
@@ -3558,11 +3560,11 @@
      "estimada": true
     },
     "titulares": [
-     "Elon Musk Floats Idea Of Cybertruck V2 Made With Optimus And Superintelligence: TSLA Stock Slips - TradingView",
-     "Should You Buy Tesla Stock Before a Possible SpaceX Merger? - The Motley Fool",
-     "Tesla gets a golden cross; the last one sparked a 12% two-week jump (TSLA:NASDAQ) - Seeking Alpha",
-     "Tesla Stock (TSLA) Flat at $424.76 (Dec 3) - Gotrade",
-     "Tesla Stock In Focus As SpaceX Merger Talks Target Christmas - Benzinga"
+     "Tesla (TSLA) Stock Still Looks Expensive Despite Its 68% Run - Yahoo Finance",
+     "Tesla Stock Quotes, Company News And Chart Analysis - Investor's Business Daily",
+     "A SpaceX Deal Could Reward Tesla Shareholders. Here's What to Check. - Nasdaq",
+     "Tesla (TSLA) Registers a Bigger Fall Than the Market: Important Facts to Note - Yahoo Finance",
+     "Tesla gets a golden cross; the last one sparked a 12% two-week jump (TSLA:NASDAQ) - Seeking Alpha"
     ]
    },
    {
@@ -3668,11 +3670,11 @@
      "estimada": true
     },
     "titulares": [
+     "Intel Stock $58.51: 7% Drop Erases the Tesla Talks Rally - FinanceFeeds",
      "Why Intel (INTC) Dipped More Than Broader Market Today - Yahoo Finance",
      "Intel (NASDAQ: INTC) stock falls 6% as OpenAI revenue concerns hit semiconductor shares - Beinsure",
-     "Intel (INTC) Stock May Trade At A Discount After Foundry Backup Talks - Yahoo Finance",
-     "Intel (NASDAQ:INTC) Stock Plunges 7% as AI Sell-Off Overshadows Tesla Chipmaking Hopes - Stocks Down Under",
-     "Intel Stock $60: INTC After Report of Tesla Chip Talks - FinanceFeeds"
+     "Intel (INTC) Handed Nearly 10% Of Its Equity To The U.S. Government - Yahoo Finance",
+     "Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is “Still Not Enough.” Time to Buy? - TIKR.com"
     ]
    }
   ],
