@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T07:05:09+00:00",
+ "generado": "2026-12-31T07:05:05+00:00",
  "universo": [
   {
    "simbolo": "SPX",
@@ -204,39 +204,39 @@
  ],
  "precios": {
   "SPX": {
-   "precio": 7393.39990234375,
-   "cambio_pct": -0.344661209837982,
-   "cierre_previo": 7418.97021484375,
+   "precio": 7331.43994140625,
+   "cambio_pct": -0.8380442253347886,
+   "cierre_previo": 7393.39990234375,
    "maximo_52": 7844.52,
    "minimo_52": 6316.91,
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "fuente": "Yahoo"
   },
   "NDX": {
-   "precio": 27755.76953125,
-   "cambio_pct": -0.6047038865987675,
-   "cierre_previo": 27924.630859375,
+   "precio": 27555.1796875,
+   "cambio_pct": -0.722696027304004,
+   "cierre_previo": 27755.76953125,
    "maximo_52": 31361.37,
    "minimo_52": 22841.42,
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "fuente": "Yahoo"
   },
   "VIX": {
-   "precio": 15.550000190734863,
-   "cambio_pct": 0.7777050109249117,
-   "cierre_previo": 15.430000305175781,
+   "precio": 16.81999969482422,
+   "cambio_pct": 8.167199283033177,
+   "cierre_previo": 15.550000190734863,
    "maximo_52": 40.03,
    "minimo_52": 0.0,
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "fuente": "Yahoo"
   },
   "DXY": {
-   "precio": 106.80699920654297,
-   "cambio_pct": -0.0028071829597520193,
-   "cierre_previo": 106.80999755859375,
-   "maximo_52": 106.84,
+   "precio": 107.05699920654297,
+   "cambio_pct": 0.0532702864887602,
+   "cierre_previo": 107.0,
+   "maximo_52": 107.073,
    "minimo_52": 95.55,
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "fuente": "Yahoo"
   },
   "NIKKEI": {
@@ -244,7 +244,7 @@
    "cambio_pct": 0.5014373947141326,
    "cierre_previo": 60755.80859375,
    "maximo_52": 72831.73,
-   "minimo_52": 50198.97,
+   "minimo_52": 50558.91,
    "fecha": "2026-12-30",
    "fuente": "Yahoo"
   },
@@ -253,389 +253,419 @@
    "cambio_pct": -1.157599159235012,
    "cierre_previo": 5238.43994140625,
    "maximo_52": 9385.59,
-   "minimo_52": 4186.95,
+   "minimo_52": 4216.68,
    "fecha": "2026-12-30",
    "fuente": "Yahoo"
   },
   "ORO": {
-   "precio": 3577.5,
-   "cambio_pct": 0.373156641331307,
-   "cierre_previo": 3564.199951171875,
+   "precio": 3576.10009765625,
+   "cambio_pct": 1.2027393826536725,
+   "cierre_previo": 3533.60009765625,
    "maximo_52": 5586.2,
    "minimo_52": 3425.2,
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "fuente": "Yahoo",
    "contrato": "GCG27.CMX"
   },
   "PLATA": {
-   "precio": 41.7400016784668,
-   "cambio_pct": 0.646222886785397,
-   "cierre_previo": 41.47200012207031,
+   "precio": 42.15999984741211,
+   "cambio_pct": 3.9217126221918086,
+   "cierre_previo": 40.569000244140625,
    "maximo_52": 121.3,
    "minimo_52": 40.052,
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "fuente": "Yahoo",
    "nota": "cambio de contrato: calculado en SIH27.CMX",
    "contrato": "SIH27.CMX"
   },
   "COBRE": {
-   "precio": 5.488999843597412,
-   "cambio_pct": 0.9842645057886346,
-   "cierre_previo": 5.435500144958496,
+   "precio": 6.313000202178955,
+   "cambio_pct": 15.21124944131862,
+   "cierre_previo": 5.479499816894531,
    "maximo_52": 6.83,
    "minimo_52": 5.191,
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "fuente": "Yahoo",
    "nota": "cambio de contrato: calculado en HGH27.CMX",
    "contrato": "HGH27.CMX"
   },
   "WTI": {
-   "precio": 78.2300033569336,
-   "cambio_pct": -0.8868579064179816,
-   "cierre_previo": 78.93000030517578,
+   "precio": 79.38999938964844,
+   "cambio_pct": 3.9680444671003734,
+   "cierre_previo": 76.36000061035156,
    "maximo_52": 119.48,
    "minimo_52": 55.76,
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "fuente": "Yahoo",
    "contrato": "CLG27.NYM"
   },
   "BRENT": {
-   "precio": 86.26000213623047,
-   "cambio_pct": -1.0552858060619785,
-   "cierre_previo": 87.18000030517578,
+   "precio": 87.54000091552734,
+   "cambio_pct": 3.8187870402717428,
+   "cierre_previo": 84.31999969482422,
    "maximo_52": 126.1,
    "minimo_52": 59.45,
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "fuente": "Yahoo",
    "nota": "cambio de contrato: calculado en BZH27.NYM",
    "contrato": "BZH27.NYM"
   },
   "US3M": {
-   "precio": 4.324999809265137,
-   "cambio_pct": 0.3480247490658339,
-   "cierre_previo": 4.309999942779541,
-   "maximo_52": 4.34,
+   "precio": 4.302999973297119,
+   "cambio_pct": -0.5086667500167064,
+   "cierre_previo": 4.324999809265137,
+   "maximo_52": 4.353,
    "minimo_52": 0.0,
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "fuente": "Yahoo",
-   "pb": 1.4999866485595703
+   "pb": -2.199983596801758
   },
   "US5Y": {
-   "precio": 4.895999908447266,
-   "cambio_pct": 0.5338813860197522,
-   "cierre_previo": 4.869999885559082,
+   "precio": 4.869999885559082,
+   "cambio_pct": -0.5310462290516904,
+   "cierre_previo": 4.895999908447266,
    "maximo_52": 5.153,
    "minimo_52": 0.0,
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "fuente": "Yahoo",
-   "pb": 2.6000022888183594
+   "pb": -2.6000022888183594
   },
   "US10Y": {
-   "precio": 5.064000129699707,
-   "cambio_pct": 0.5560038923397181,
-   "cierre_previo": 5.035999774932861,
+   "precio": 5.056000232696533,
+   "cambio_pct": -0.15797584514770646,
+   "cierre_previo": 5.064000129699707,
    "maximo_52": 5.364,
    "minimo_52": 0.0,
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "fuente": "Yahoo",
-   "pb": 2.8000354766845703
+   "pb": -0.7999897003173828
   },
   "US30Y": {
-   "precio": 5.460000038146973,
-   "cambio_pct": 0.4045574687401077,
-   "cierre_previo": 5.438000202178955,
+   "precio": 5.4710001945495605,
+   "cambio_pct": 0.20146806457388422,
+   "cierre_previo": 5.460000038146973,
    "maximo_52": 5.732,
    "minimo_52": 0.0,
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "fuente": "Yahoo",
-   "pb": 2.199983596801758
+   "pb": 1.100015640258789
   },
   "ASHR": {
-   "precio": 28.59,
-   "cambio_pct": -0.1048242,
-   "cierre_previo": 28.62,
+   "precio": 28.91,
+   "cambio_pct": 1.11927,
+   "cierre_previo": 28.59,
    "maximo_52": 37.33,
    "minimo_52": 28.51,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "XLE": {
-   "precio": 63.11,
-   "cambio_pct": 1.30016,
-   "cierre_previo": 62.3,
+   "precio": 62.67,
+   "cambio_pct": -0.69719923,
+   "cierre_previo": 63.11,
    "maximo_52": 70.15,
-   "minimo_52": 44.29,
-   "fecha": "2026-12-29"
+   "minimo_52": 44.49,
+   "fecha": "2026-12-30"
   },
   "XLF": {
-   "precio": 55.97,
-   "cambio_pct": -0.017860524,
-   "cierre_previo": 55.98,
+   "precio": 55.43,
+   "cambio_pct": -0.96480419,
+   "cierre_previo": 55.97,
    "maximo_52": 60.040001,
    "minimo_52": 47.67,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "XLK": {
-   "precio": 166.3,
-   "cambio_pct": -0.62148519,
-   "cierre_previo": 167.34,
+   "precio": 165.25,
+   "cambio_pct": -0.63139088,
+   "cierre_previo": 166.3,
    "maximo_52": 203.25,
    "minimo_52": 126.68,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "XLU": {
-   "precio": 43.59,
-   "cambio_pct": -0.091682133,
-   "cierre_previo": 43.63,
+   "precio": 43.0,
+   "cambio_pct": -1.35352,
+   "cierre_previo": 43.59,
    "maximo_52": 47.8,
    "minimo_52": 39.029999,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "XLY": {
-   "precio": 118.42,
-   "cambio_pct": -0.075946305,
-   "cierre_previo": 118.51,
+   "precio": 117.68,
+   "cambio_pct": -0.62489265,
+   "cierre_previo": 118.42,
    "maximo_52": 125.010002,
    "minimo_52": 105.19,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "XLP": {
-   "precio": 89.24,
-   "cambio_pct": -0.056000729,
-   "cierre_previo": 89.29,
+   "precio": 88.099998,
+   "cambio_pct": -1.27745,
+   "cierre_previo": 89.24,
    "maximo_52": 93.75,
    "minimo_52": 76.51,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "XLV": {
-   "precio": 181.71001,
-   "cambio_pct": 0.1985115,
-   "cierre_previo": 181.35001,
+   "precio": 180.7,
+   "cambio_pct": -0.55583607,
+   "cierre_previo": 181.71001,
    "maximo_52": 192.32001,
    "minimo_52": 141.97,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "XLI": {
-   "precio": 169.13,
-   "cambio_pct": -0.31238876,
-   "cierre_previo": 169.66,
+   "precio": 167.89,
+   "cambio_pct": -0.73316707,
+   "cierre_previo": 169.13,
    "maximo_52": 188.19,
    "minimo_52": 154.98,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "NVDA": {
-   "precio": 140.11,
-   "cambio_pct": -1.22665,
-   "cierre_previo": 141.85001,
+   "precio": 136.67,
+   "cambio_pct": -2.45522,
+   "cierre_previo": 140.11,
    "maximo_52": 243.37,
    "minimo_52": 118.25,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "MRVL": {
-   "precio": 159.62,
-   "cambio_pct": -1.41437,
-   "cierre_previo": 161.91,
+   "precio": 157.96001,
+   "cambio_pct": -1.039963,
+   "cierre_previo": 159.62,
    "maximo_52": 329.88,
    "minimo_52": 70.69,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "AVGO": {
-   "precio": 397.98001,
-   "cambio_pct": -1.51935,
-   "cierre_previo": 404.12,
+   "precio": 393.69,
+   "cambio_pct": -1.077946,
+   "cierre_previo": 397.98001,
    "maximo_52": 495.0,
    "minimo_52": 278.0,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "SMH": {
-   "precio": 444.029999,
-   "cambio_pct": -1.73719,
-   "cierre_previo": 451.88,
+   "precio": 437.14001,
+   "cambio_pct": -1.55169,
+   "cierre_previo": 444.029999,
    "maximo_52": 671.83002,
    "minimo_52": 359.85999,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "MU": {
-   "precio": 712.34998,
-   "cambio_pct": -4.544,
-   "cierre_previo": 746.26001,
+   "precio": 698.21997,
+   "cambio_pct": -1.98358,
+   "cierre_previo": 712.34998,
    "maximo_52": 1255.0,
-   "minimo_52": 278.5,
-   "fecha": "2026-12-29"
+   "minimo_52": 284.17999,
+   "fecha": "2026-12-30"
   },
   "AMD": {
-   "precio": 476.95001,
-   "cambio_pct": -1.48307,
-   "cierre_previo": 484.13,
+   "precio": 473.049988,
+   "cambio_pct": -0.81770087,
+   "cierre_previo": 476.95001,
    "maximo_52": 658.52002,
    "minimo_52": 188.22,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "SHY": {
-   "precio": 81.11,
-   "cambio_pct": -0.012330049,
-   "cierre_previo": 81.12,
+   "precio": 81.15,
+   "cambio_pct": 0.049316872,
+   "cierre_previo": 81.11,
    "maximo_52": 83.2,
    "minimo_52": 80.95,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "IEF": {
-   "precio": 90.51,
-   "cambio_pct": -0.23148047,
-   "cierre_previo": 90.72,
+   "precio": 90.54,
+   "cambio_pct": 0.033144159,
+   "cierre_previo": 90.51,
    "maximo_52": 98.050003,
    "minimo_52": 88.64,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "TLT": {
-   "precio": 79.45,
-   "cambio_pct": -0.27614061,
-   "cierre_previo": 79.67,
+   "precio": 79.17,
+   "cambio_pct": -0.35242138,
+   "cierre_previo": 79.45,
    "maximo_52": 90.86,
    "minimo_52": 76.43,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "LQD": {
-   "precio": 102.78,
-   "cambio_pct": -0.13602739,
-   "cierre_previo": 102.92,
+   "precio": 102.67,
+   "cambio_pct": -0.10702531,
+   "cierre_previo": 102.78,
    "maximo_52": 111.93,
    "minimo_52": 101.2,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "HYG": {
-   "precio": 76.28,
-   "cambio_pct": -0.013110678,
-   "cierre_previo": 76.29,
+   "precio": 76.080002,
+   "cambio_pct": -0.26218793,
+   "cierre_previo": 76.28,
    "maximo_52": 81.24,
    "minimo_52": 75.84,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "USO": {
-   "precio": 133.13,
-   "cambio_pct": -1.74907,
-   "cierre_previo": 135.5,
+   "precio": 130.31,
+   "cambio_pct": -2.11824,
+   "cierre_previo": 133.13,
    "maximo_52": 171.82001,
    "minimo_52": 67.35,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "EUR/USD": {
-   "precio": 1.06237,
-   "cambio_pct": -0.023526755,
-   "cierre_previo": 1.06262,
+   "precio": 1.05873,
+   "cambio_pct": -0.084935308,
+   "cierre_previo": 1.05963,
    "maximo_52": 1.20656,
-   "minimo_52": 1.06202,
-   "fecha": "2026-12-30"
+   "minimo_52": 1.05857,
+   "fecha": "2026-12-31"
   },
   "USD/JPY": {
-   "precio": 162.46839,
-   "cambio_pct": -0.17293412,
-   "cierre_previo": 162.74984,
+   "precio": 162.44554,
+   "cambio_pct": 0.021340935,
+   "cierre_previo": 162.41088,
    "maximo_52": 164.08805,
    "minimo_52": 152.0463,
-   "fecha": "2026-12-30"
+   "fecha": "2026-12-31"
   },
   "USD/CNY": {
-   "precio": 6.66334,
-   "cambio_pct": -0.18185958,
-   "cierre_previo": 6.67548,
-   "maximo_52": 7.02784,
+   "precio": 6.66718,
+   "cambio_pct": 0.073848814,
+   "cierre_previo": 6.66226,
+   "maximo_52": 7.02427,
    "minimo_52": 6.62334,
-   "fecha": "2026-12-30"
+   "fecha": "2026-12-31"
   },
   "BTC/USD": {
-   "precio": 48607.97,
-   "cambio_pct": 1.10866,
-   "cierre_previo": 48074.98,
+   "precio": 50939.43,
+   "cambio_pct": 1.8789,
+   "cierre_previo": 49999.98,
    "maximo_52": 97924.49,
    "minimo_52": 40832.87,
-   "fecha": "2026-12-30"
+   "fecha": "2026-12-31"
   }
  },
  "titulares": [
   {
    "fuente": "Economia",
-   "titular": "Exclusive-India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
-   "fecha": "2026-12-30 06:48:22"
+   "titular": "Factbox-Asian financial firms tighten online controls amid cyber threats over holidays",
+   "fecha": "2026-12-31 06:18:26"
   },
   {
    "fuente": "Economia",
-   "titular": "Dollar near 22-month high before Fed minutes; yen firms in thin trade",
-   "fecha": "2026-12-30 05:42:36"
+   "titular": "Analysis-Wars, hacks and the AI race top investors’ 2027 geopolitical risk watchlist",
+   "fecha": "2026-12-31 06:12:43"
   },
   {
    "fuente": "Economia",
-   "titular": "China says U.S. chip curbs threaten Taiwan’s semiconductor supply chain",
-   "fecha": "2026-12-30 05:28:03"
+   "titular": "Stocks drift, dollar stands tall as AI worries loom over 2027",
+   "fecha": "2026-12-31 05:12:21"
   },
   {
    "fuente": "Economia",
-   "titular": "China blames Taiwan for betraying its own interests over US chip bill",
-   "fecha": "2026-12-30 04:54:17"
+   "titular": "Trump signs legislation banning Chinese cars from U.S. market, Reuters reports",
+   "fecha": "2026-12-31 04:20:50"
   },
   {
    "fuente": "Economia",
-   "titular": "For most Cubans, day-to-day survival remains the priority",
-   "fecha": "2026-12-30 02:30:19"
+   "titular": "China’s yuan poised for best year since 2020 as exports, FX inflows fuel gains",
+   "fecha": "2026-12-31 04:18:16"
   },
   {
    "fuente": "Economia",
-   "titular": "Rubio spoke with Castro’s grandson after Cuba strike, Bloomberg reports",
-   "fecha": "2026-12-30 02:09:46"
+   "titular": "U.S. to impose 15% tariff on refined copper imports; prices spike",
+   "fecha": "2026-12-31 03:59:05"
   },
   {
    "fuente": "Economia",
-   "titular": "Trump signals progress in Cuba talks, says Rubio presenting U.S. terms",
-   "fecha": "2026-12-30 01:47:28"
+   "titular": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
+   "fecha": "2026-12-31 03:54:17"
   },
   {
    "fuente": "Economia",
-   "titular": "Asia shares stumble, dollar steady ahead of Fed minutes",
-   "fecha": "2026-12-30 01:36:20"
+   "titular": "China’s factory slump persists in December as demand sags",
+   "fecha": "2026-12-31 03:24:30"
   },
   {
    "fuente": "Mercados",
-   "titular": "Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed",
-   "fecha": "2026-12-30 06:13:04"
+   "titular": "Cancellation threat hangs over offshore wind schemes in Europe - report",
+   "fecha": "2026-12-31 06:35:27"
   },
   {
    "fuente": "Mercados",
-   "titular": "Taiwan stocks higher at close of trade; Taiwan Weighted up 0.79%",
-   "fecha": "2026-12-30 06:00:04"
+   "titular": "Analysis-Asian financial firms sacrifice speed, efficiency as cyber threats mount",
+   "fecha": "2026-12-31 06:24:19"
   },
   {
    "fuente": "Mercados",
-   "titular": "U.S. stock futures tick higher ahead of Fed minutes",
-   "fecha": "2026-12-30 05:40:09"
+   "titular": "Taiwan stocks lower at close of trade; Taiwan Weighted down 0.60%",
+   "fecha": "2026-12-31 06:00:04"
   },
   {
    "fuente": "Mercados",
-   "titular": "Australia stocks lower at close of trade; S&P/ASX 200 down 0.02%",
-   "fecha": "2026-12-30 05:30:04"
+   "titular": "Asia stocks subdued amid AI, Fed tightening worries; annual gains intact",
+   "fecha": "2026-12-31 05:46:58"
   },
   {
    "fuente": "Mercados",
-   "titular": "India’s Vedanta group targets $50 billion revenue, $20 billion profit over next two years",
-   "fecha": "2026-12-30 05:24:26"
+   "titular": "U.S. stock futures tick down after Wall Street’s third straight decline",
+   "fecha": "2026-12-31 05:36:05"
   },
   {
    "fuente": "Mercados",
-   "titular": "South Korea blocks Naver’s $11 billion takeover of crypto exchange operator",
-   "fecha": "2026-12-30 05:18:19"
+   "titular": "Chinese copper stocks surge as U.S. tariff decision lifts metal prices",
+   "fecha": "2026-12-31 05:32:50"
   },
   {
    "fuente": "Mercados",
-   "titular": "S. Korea blocks Naver’s $11 bln takeover of top crypto exchange operator",
-   "fecha": "2026-12-30 05:07:25"
+   "titular": "Trump signs legislation to ban Chinese cars through at least 2042",
+   "fecha": "2026-12-31 05:24:37"
   },
   {
    "fuente": "Mercados",
-   "titular": "Oracle borrowing up to $16 billion to buy OpenAI’s Jalapeño chips, the Information reports",
-   "fecha": "2026-12-30 03:48:22"
+   "titular": "Kering CEO de Meo apologises after calling Gucci’s top clients ’crazies’",
+   "fecha": "2026-12-31 03:48:22"
   },
   {
    "fuente": "Divisas",
-   "titular": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
-   "fecha": "2026-12-30 04:30:20"
+   "titular": "Trump imposes 15% tariff on refined copper imports from January 1",
+   "fecha": "2026-12-31 06:12:26"
+  },
+  {
+   "fuente": "Divisas",
+   "titular": "Reaction to US imposing import tariffs on refined copper",
+   "fecha": "2026-12-31 06:06:41"
+  },
+  {
+   "fuente": "Divisas",
+   "titular": "Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention",
+   "fecha": "2026-12-31 05:05:42"
+  },
+  {
+   "fuente": "Divisas",
+   "titular": "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes",
+   "fecha": "2026-12-30 21:42:35"
+  },
+  {
+   "fuente": "Divisas",
+   "titular": "Dollar holds near 22-month high as Fed minutes show more rate hikes likely",
+   "fecha": "2026-12-30 19:19:17"
+  },
+  {
+   "fuente": "Divisas",
+   "titular": "Treasury yields rise for second day as investors brace for Fed minutes",
+   "fecha": "2026-12-30 14:20:39"
+  },
+  {
+   "fuente": "Divisas",
+   "titular": "Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets",
+   "fecha": "2026-12-30 10:32:09"
   },
   {
    "fuente": "Divisas",
@@ -643,79 +673,64 @@
    "fecha": "2026-12-29 22:11:11"
   },
   {
-   "fuente": "Divisas",
-   "titular": "Dollar reaches 22-month high as Fed minutes loom",
-   "fecha": "2026-12-29 19:36:38"
-  },
-  {
-   "fuente": "Divisas",
-   "titular": "Treasury yields jump to multi-week highs as haven demand fades, inflation worries",
-   "fecha": "2026-12-29 14:13:59"
-  },
-  {
-   "fuente": "Divisas",
-   "titular": "Sterling today: Pound inches up as Fed outlook and global tensions cap gains",
-   "fecha": "2026-12-29 10:34:10"
-  },
-  {
-   "fuente": "Divisas",
-   "titular": "Dollar rises as chip curbs and US strike on Cuba hit risk appetite",
-   "fecha": "2026-12-28 22:17:21"
-  },
-  {
-   "fuente": "Divisas",
-   "titular": "Yen briefly hits 5-month low after BOJ policy signals",
-   "fecha": "2026-12-28 02:21:22"
-  },
-  {
-   "fuente": "Divisas",
-   "titular": "Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets",
-   "fecha": "2026-12-26 07:33:52"
+   "fuente": "Materias",
+   "titular": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop",
+   "fecha": "2026-12-31 05:53:08"
   },
   {
    "fuente": "Materias",
-   "titular": "Gold edges higher after two-session slide; Fed minutes in focus",
-   "fecha": "2026-12-30 06:06:31"
+   "titular": "Oil prices jump 4% as Houthi threats and Iran strike risk revive supply fears",
+   "fecha": "2026-12-31 04:58:26"
   },
   {
    "fuente": "Materias",
-   "titular": "Iraq’s Kataib Hezbollah reaffirms backing for arms control pact",
-   "fecha": "2026-12-30 05:36:19"
+   "titular": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
+   "fecha": "2026-12-31 04:36:23"
   },
   {
    "fuente": "Materias",
-   "titular": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery",
-   "fecha": "2026-12-30 05:30:26"
+   "titular": "Trump vetoes amendment to infrastructure bill as Democrats ready to control Congress",
+   "fecha": "2026-12-31 01:00:22"
   },
   {
    "fuente": "Materias",
-   "titular": "Oil falls more than 1% as US stockpiles rise",
-   "fecha": "2026-12-30 04:42:21"
+   "titular": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
+   "fecha": "2026-12-31 00:06:07"
   },
   {
    "fuente": "Materias",
-   "titular": "Oil falls as U.S. stockpile build offsets Hormuz risks, renewed Iran tensions",
-   "fecha": "2026-12-30 00:59:33"
+   "titular": "Oil posts five-day losing streak after biggest U.S. inventory build since August",
+   "fecha": "2026-12-30 22:30:46"
   },
   {
    "fuente": "Materias",
-   "titular": "Oil prices dip despite Gulf tanker attacks",
-   "fecha": "2026-12-29 22:36:35"
+   "titular": "Oil down 3% as US inventories rise, prices still up sharply for year",
+   "fecha": "2026-12-30 19:54:20"
   },
   {
    "fuente": "Materias",
-   "titular": "Maduro’s security forces terrorized Venezuela. The US is keeping them ‘muzzled’ but in place",
-   "fecha": "2026-12-29 22:24:34"
-  },
-  {
-   "fuente": "Materias",
-   "titular": "Oil prices fall as Hormuz risks clash with 2027 supply surplus outlook",
-   "fecha": "2026-12-29 22:23:46"
+   "titular": "Gold holds losses after Fed minutes show more interest rate hikes likely",
+   "fecha": "2026-12-30 19:26:06"
   },
   {
    "fuente": "Cripto",
-   "titular": "Bitcoin slips as Treasury yields top 5%, ETF outflows return",
-   "fecha": "2026-12-30 06:43:39"
+   "titular": "Bitcoin tops $51,000 as quantum-security compromise fuels year-end rally",
+   "fecha": "2026-12-31 06:32:59"
+  },
+  {
+   "fuente": "Cripto",
+   "titular": "Bitcoin catches a break, climbs over 3% to snap a four-day losing streak",
+   "fecha": "2026-12-30 22:57:28"
+  },
+  {
+   "fuente": "Cripto",
+   "titular": "Synergy Network’s Quantum-Safe Coin Launches Stage 2 Presale Following a 158% Price Increase",
+   "fecha": "2026-12-30 20:15:04"
+  },
+  {
+   "fuente": "Cripto",
+   "titular": "ChangeNOW Reports 2026 Milestones: Over 2,000 New Partners and an Expanded Business Platform",
+   "fecha": "2026-12-30 13:09:49"
   },
   {
    "fuente": "Cripto",
@@ -738,19 +753,19 @@
    "fecha": "2026-12-28 22:27:51"
   },
   {
-   "fuente": "Cripto",
-   "titular": "Bybit Reinforces Support for VIP Clients With Extended Tier Protection",
-   "fecha": "2026-12-28 11:19:22"
+   "fuente": "CNBC mercados",
+   "titular": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+   "fecha": "Wed, 30 Dec 2026 23:13:14 GMT"
   },
   {
-   "fuente": "Cripto",
-   "titular": "Coinbase stock dips premarket after Christmas Day cyberattack",
-   "fecha": "2026-12-28 10:01:04"
+   "fuente": "CNBC mercados",
+   "titular": "Prediction market traders are split on rate outlook for 2027",
+   "fecha": "Wed, 30 Dec 2026 19:47:49 GMT"
   },
   {
-   "fuente": "Cripto",
-   "titular": "Bitcoin ticks up near $50,000, but sentiment remains subdued",
-   "fecha": "2026-12-27 10:39:20"
+   "fuente": "CNBC mercados",
+   "titular": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "fecha": "Wed, 30 Dec 2026 19:43:41 GMT"
   },
   {
    "fuente": "CNBC mercados",
@@ -778,19 +793,9 @@
    "fecha": "Tue, 22 Dec 2026 05:53:00 GMT"
   },
   {
-   "fuente": "CNBC mercados",
-   "titular": "Christmas tree indicator points to cautious consumer spending",
-   "fecha": "Tue, 22 Dec 2026 15:27:35 GMT"
-  },
-  {
-   "fuente": "CNBC mercados",
-   "titular": "Capital One to buy Cars.com for about $993 million",
-   "fecha": "Mon, 21 Dec 2026 21:05:55 GMT"
-  },
-  {
-   "fuente": "CNBC mercados",
-   "titular": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-   "fecha": "Sat, 19 Dec 2026 04:28:46 GMT"
+   "fuente": "CNBC economia",
+   "titular": "China's factory activity contracts for a third straight month",
+   "fecha": "Thu, 31 Dec 2026 02:42:53 GMT"
   },
   {
    "fuente": "CNBC economia",
@@ -826,11 +831,6 @@
    "fuente": "CNBC economia",
    "titular": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
    "fecha": "Thu, 17 Dec 2026 08:56:23 GMT"
-  },
-  {
-   "fuente": "CNBC economia",
-   "titular": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-   "fecha": "Thu, 17 Dec 2026 03:52:12 GMT"
   }
  ],
  "fallos": [
@@ -894,48 +894,48 @@
      "resumen": "batio el consenso por 17,3 % (1,63 $ frente a 1,39 $) y aun asi cayo"
     }
    ],
-   "dias_sin_revisar": 104,
+   "dias_sin_revisar": 105,
    "caducada": true,
    "fuente": "copia de seguridad"
   },
   "semana": [],
   "niveles": {
    "BTC/USD": {
-    "precio": 48638.95,
-    "ema50": 54495.2,
-    "ema200": 66200.58,
-    "dist_ema50": -10.75,
-    "dist_ema200": -26.53,
+    "precio": 50906.48,
+    "ema50": 54405.79,
+    "ema200": 65915.08,
+    "dist_ema50": -6.43,
+    "dist_ema200": -22.77,
     "max52": 87395.67,
     "min52": 40832.87,
-    "atr": 2115.12,
+    "atr": 2142.62,
     "resistencias": [
      {
       "precio": 57957.6,
-      "desde": 57640.33,
-      "hasta": 58274.87,
+      "desde": 57636.21,
+      "hasta": 58278.99,
       "toques": 2,
-      "dist_pct": 19.16,
+      "dist_pct": 13.85,
       "tipo": "suelo",
-      "hace_velas": 182
+      "hace_velas": 183
      },
      {
-      "precio": 62405.12,
-      "desde": 62087.85,
-      "hasta": 62722.39,
+      "precio": 67124.15,
+      "desde": 66802.76,
+      "hasta": 67445.54,
       "toques": 2,
-      "dist_pct": 28.3,
-      "tipo": "suelo",
-      "hace_velas": 138
+      "dist_pct": 31.86,
+      "tipo": "techo",
+      "hace_velas": 163
      }
     ],
     "soportes": [
      {
       "precio": 40832.87,
-      "desde": 40515.6,
-      "hasta": 41150.14,
+      "desde": 40511.48,
+      "hasta": 41154.26,
       "toques": 1,
-      "dist_pct": -16.05,
+      "dist_pct": -19.79,
       "tipo": "suelo",
       "extremo": "mínimo 52 sem"
      }
@@ -947,36 +947,36 @@
       "desde": 81196.01,
       "hasta": 82850.0,
       "toques": 5,
-      "dist_pct": 68.75,
+      "dist_pct": 61.23,
       "tipo": "los dos",
-      "hace_velas": 56
+      "hace_velas": 57
      },
      {
       "precio": 79893.07,
       "desde": 79485.66,
       "hasta": 80393.56,
       "toques": 3,
-      "dist_pct": 64.26,
+      "dist_pct": 56.94,
       "tipo": "los dos",
-      "hace_velas": 76
+      "hace_velas": 77
      },
      {
       "precio": 57957.6,
-      "desde": 57640.33,
-      "hasta": 58274.87,
+      "desde": 57636.21,
+      "hasta": 58278.99,
       "toques": 2,
-      "dist_pct": 19.16,
+      "dist_pct": 13.85,
       "tipo": "suelo",
-      "hace_velas": 182
+      "hace_velas": 183
      },
      {
-      "precio": 62405.12,
-      "desde": 62087.85,
-      "hasta": 62722.39,
+      "precio": 67124.15,
+      "desde": 66802.76,
+      "hasta": 67445.54,
       "toques": 2,
-      "dist_pct": 28.3,
-      "tipo": "suelo",
-      "hace_velas": 138
+      "dist_pct": 31.86,
+      "tipo": "techo",
+      "hace_velas": 163
      }
     ]
    }
@@ -986,50 +986,50 @@
     "ticker": "ORCL",
     "empresa": "Oracle",
     "fecha": "2026-09-10",
-    "precio": 115.26,
-    "dia": -2.081383881826371,
-    "desde_resultados": -28.688981838614637,
+    "precio": 113.42,
+    "dia": -1.5963941811404592,
+    "desde_resultados": -29.82738678305501,
     "reaccion_pct": -1.74,
     "sorpresa": null,
     "real": null,
     "consenso": null,
     "resumen": "batio el consenso por 17,3 % (1,63 $ frente a 1,39 $) y aun asi cayo",
     "niveles": {
-     "precio": 115.26,
-     "ema50": 117.4,
-     "ema200": 144.28,
-     "dist_ema50": -1.82,
-     "dist_ema200": -20.11,
+     "precio": 113.42,
+     "ema50": 117.24,
+     "ema200": 143.97,
+     "dist_ema50": -3.26,
+     "dist_ema200": -21.22,
      "max52": 250.25,
      "min52": 92.27,
-     "atr": 5.61,
+     "atr": 5.72,
      "resistencias": [
       {
        "precio": 120.05,
        "desde": 118.86,
        "hasta": 121.24,
        "toques": 2,
-       "dist_pct": 4.16,
+       "dist_pct": 5.85,
        "tipo": "suelo",
-       "hace_velas": 425
+       "hace_velas": 426
       },
       {
        "precio": 124.38,
        "desde": 122.76,
        "hasta": 126.0,
        "toques": 2,
-       "dist_pct": 7.91,
+       "dist_pct": 9.66,
        "tipo": "los dos",
-       "hace_velas": 5
+       "hace_velas": 6
       }
      ],
      "soportes": [
       {
        "precio": 92.27,
-       "desde": 91.43,
-       "hasta": 93.11,
+       "desde": 91.41,
+       "hasta": 93.13,
        "toques": 1,
-       "dist_pct": -19.95,
+       "dist_pct": -18.65,
        "tipo": "suelo",
        "extremo": "mínimo 52 sem"
       }
@@ -1041,57 +1041,57 @@
        "desde": 134.57,
        "hasta": 139.72,
        "toques": 8,
-       "dist_pct": 19.21,
+       "dist_pct": 21.14,
        "tipo": "suelo",
-       "hace_velas": 72
+       "hace_velas": 73
       },
       {
        "precio": 153.24,
        "desde": 152.42,
        "hasta": 154.26,
        "toques": 4,
-       "dist_pct": 32.95,
+       "dist_pct": 35.1,
        "tipo": "los dos",
-       "hace_velas": 68
+       "hace_velas": 69
       },
       {
        "precio": 148.16,
        "desde": 146.94,
        "hasta": 149.07,
        "toques": 3,
-       "dist_pct": 28.55,
+       "dist_pct": 30.63,
        "tipo": "techo",
-       "hace_velas": 42
+       "hace_velas": 43
       },
       {
        "precio": 171.02,
-       "desde": 170.34,
-       "hasta": 172.02,
+       "desde": 170.32,
+       "hasta": 172.04,
        "toques": 3,
-       "dist_pct": 48.38,
+       "dist_pct": 50.78,
        "tipo": "los dos",
-       "hace_velas": 78
+       "hace_velas": 79
       }
      ]
     },
     "titulares": [
-     "Oracle Stock Halved, Yet Buying Now May Be Early - Trefis",
      "Oracle (ORCL), Why Is The Stock Getting Attention Now? - Yahoo Finance",
-     "Oracle Is Down 40% This Year as OpenAI Worries Weigh on AI Infrastructure Stocks. What Will It Take to Get ORCL Stock Back to $150? - 24/7 Wall St.",
-     "Wall Street Sees 74% Upside for Oracle Despite OpenAI Concerns - TradingView",
-     "Micron Stock Hasn’t Had an Up Day Since Earnings. Buy the Dip at 3.6 Times Forward Earnings? - The Globe and Mail"
+     "Morgan Stanley Says Oracle Would Crack First if AI Spending Stops. Our Model Still Sees 44% Upside - 24/7 Wall St.",
+     "Oracle Stock Halved, Yet Buying Now May Be Early - Trefis",
+     "Oracle (NYSE:ORCL) Stock Price Down 1.6% - Here's What Happened - MarketBeat",
+     "Oracle Is Down 40% in 2026 While Palantir Is Up 28%: Which Is the Better Buy? - TIKR.com"
     ]
    }
   ],
   "sentimiento": {
    "bolsa": {
     "ahora": {
-     "valor": 49,
-     "etiqueta": "Neutral"
+     "valor": 44,
+     "etiqueta": "Miedo"
     },
     "ayer": {
-     "valor": 49,
-     "etiqueta": "Neutral"
+     "valor": 44,
+     "etiqueta": "Miedo"
     },
     "semana": {
      "valor": 52,
@@ -1102,34 +1102,34 @@
      "etiqueta": "Miedo"
     },
     "ano": {
-     "valor": 46,
-     "etiqueta": "Neutral"
+     "valor": 43,
+     "etiqueta": "Miedo"
     },
     "fuente": "CNN",
     "dos_semanas": {
-     "valor": 28,
+     "valor": 37,
      "etiqueta": "Miedo"
     }
    },
    "cripto": {
     "ahora": {
-     "valor": 10,
+     "valor": 19,
      "etiqueta": "Miedo extremo"
     },
     "ayer": {
-     "valor": 12,
-     "etiqueta": "Miedo extremo"
-    },
-    "semana": {
      "valor": 10,
      "etiqueta": "Miedo extremo"
     },
+    "semana": {
+     "valor": 13,
+     "etiqueta": "Miedo extremo"
+    },
     "dos_semanas": {
-     "valor": 6,
+     "valor": 8,
      "etiqueta": "Miedo extremo"
     },
     "mes": {
-     "valor": 19,
+     "valor": 12,
      "etiqueta": "Miedo extremo"
     },
     "fuente": "alternative.me"
@@ -1139,98 +1139,98 @@
    "cot": [
     {
      "mercado": "S&P 500 (E-mini)",
-     "fecha": "2026-12-21",
-     "neto": -112151,
-     "cambio": -65917,
-     "pct_oi": -5.985721925533266,
-     "extremo": 36.141502036703116
+     "fecha": "2026-12-28",
+     "neto": -142663,
+     "cambio": -30512,
+     "pct_oi": -7.6107187992964525,
+     "extremo": 27.504408846566477
     },
     {
      "mercado": "Nasdaq 100 (mini)",
-     "fecha": "2026-12-21",
-     "neto": 41209,
-     "cambio": 18866,
-     "pct_oi": 15.890564146068716,
-     "extremo": 82.63895304080062
+     "fecha": "2026-12-28",
+     "neto": 40290,
+     "cambio": -919,
+     "pct_oi": 15.48906462042373,
+     "extremo": 81.69566333076726
     },
     {
      "mercado": "Bono 10 años",
-     "fecha": "2026-12-21",
-     "neto": -733206,
-     "cambio": -59589,
-     "pct_oi": -11.63688271222853,
-     "extremo": 49.113187442672
+     "fecha": "2026-12-28",
+     "neto": -804483,
+     "cambio": -71277,
+     "pct_oi": -12.800742251886698,
+     "extremo": 40.58923913862403
     },
     {
      "mercado": "Dólar DXY",
-     "fecha": "2026-12-21",
-     "neto": 18371,
-     "cambio": 754,
-     "pct_oi": 36.49166716326003,
-     "extremo": 89.37342326108222
+     "fecha": "2026-12-28",
+     "neto": 17927,
+     "cambio": -444,
+     "pct_oi": 36.18911116942891,
+     "extremo": 88.23044843741955
     },
     {
      "mercado": "Euro",
-     "fecha": "2026-12-21",
-     "neto": -83079,
-     "cambio": -2785,
-     "pct_oi": -9.775713625094282,
-     "extremo": 22.097865694950546
+     "fecha": "2026-12-28",
+     "neto": -85679,
+     "cambio": -2600,
+     "pct_oi": -9.985303903847207,
+     "extremo": 21.328853343429085
     },
     {
      "mercado": "Yen",
-     "fecha": "2026-12-21",
-     "neto": 17512,
-     "cambio": 12688,
-     "pct_oi": 4.712188401429371,
-     "extremo": 55.50786247884766
+     "fecha": "2026-12-28",
+     "neto": 466,
+     "cambio": -17046,
+     "pct_oi": 0.12517459976361878,
+     "extremo": 50.81761525444715
     },
     {
      "mercado": "Oro",
-     "fecha": "2026-12-21",
-     "neto": 169813,
-     "cambio": 1256,
-     "pct_oi": 45.806516004078574,
-     "extremo": 20.97740769289227
+     "fecha": "2026-12-28",
+     "neto": 166059,
+     "cambio": -3754,
+     "pct_oi": 44.85959343553725,
+     "extremo": 18.9396489018684
     },
     {
      "mercado": "Plata",
-     "fecha": "2026-12-21",
-     "neto": 11837,
-     "cambio": -1690,
-     "pct_oi": 10.460225163924285,
+     "fecha": "2026-12-28",
+     "neto": 11237,
+     "cambio": -600,
+     "pct_oi": 9.687152475452375,
      "extremo": 0.0
     },
     {
      "mercado": "Cobre",
-     "fecha": "2026-12-21",
-     "neto": 13788,
-     "cambio": 59,
-     "pct_oi": 4.649704082148819,
-     "extremo": 37.13660294152892
+     "fecha": "2026-12-28",
+     "neto": 18170,
+     "cambio": 4382,
+     "pct_oi": 6.023816785794799,
+     "extremo": 40.637357896671006
     },
     {
      "mercado": "Petróleo WTI",
-     "fecha": "2026-12-21",
-     "neto": 30039,
-     "cambio": 1215,
-     "pct_oi": 1.6442292692405587,
-     "extremo": 0.4378899112326871
+     "fecha": "2026-12-28",
+     "neto": 26378,
+     "cambio": -3661,
+     "pct_oi": 1.4334880146859428,
+     "extremo": 0.0
     },
     {
      "mercado": "Bitcoin (CME)",
-     "fecha": "2026-12-21",
-     "neto": 739,
-     "cambio": 1814,
-     "pct_oi": 4.191005501049169,
-     "extremo": 50.46948356807512
+     "fecha": "2026-12-28",
+     "neto": 2523,
+     "cambio": 1784,
+     "pct_oi": 15.38039502560351,
+     "extremo": 78.38810641627543
     }
    ],
    "btc": {
-    "ahora": 1.95,
-    "ayer": 1.9,
-    "semana": 2.36,
-    "fecha": "2026-12-29",
+    "ahora": 1.44,
+    "ayer": 1.86,
+    "semana": 1.65,
+    "fecha": "2026-12-30",
     "fuente": "OKX"
    }
   },
@@ -1238,149 +1238,155 @@
    {
     "ticker": "KO",
     "nombre": "Coca-Cola",
-    "fecha": "2026-12-29",
-    "precio": 94.7,
-    "dia": -0.16867347784089715,
-    "semana": 2.069409564784075,
-    "mes": -2.772078578375936,
-    "ano": 35.459865523607135,
+    "fecha": "2026-12-30",
+    "precio": 94.11,
+    "dia": -0.6230162163712416,
+    "semana": 0.8897961427063228,
+    "mes": -1.9074440113469149,
+    "ano": 34.61592859472038,
     "niveles": {
-     "precio": 94.7,
-     "ema50": 93.98,
-     "ema200": 87.05,
-     "dist_ema50": 0.77,
-     "dist_ema200": 8.79,
+     "precio": 94.11,
+     "ema50": 93.99,
+     "ema200": 87.12,
+     "dist_ema50": 0.13,
+     "dist_ema200": 8.03,
      "max52": 100.56,
      "min52": 67.27,
-     "atr": 1.34,
+     "atr": 1.26,
      "resistencias": [
       {
        "precio": 100.56,
-       "desde": 100.36,
-       "hasta": 100.76,
+       "desde": 100.37,
+       "hasta": 100.75,
        "toques": 1,
-       "dist_pct": 6.19,
+       "dist_pct": 6.85,
        "tipo": "techo",
        "extremo": "máximo 52 sem"
       }
      ],
      "soportes": [
       {
-       "precio": 93.31,
-       "desde": 93.0,
-       "hasta": 93.61,
+       "precio": 92.74,
+       "desde": 92.49,
+       "hasta": 93.0,
        "toques": 2,
-       "dist_pct": -1.47,
-       "tipo": "suelo",
-       "hace_velas": 17
+       "dist_pct": -1.45,
+       "tipo": "los dos",
+       "hace_velas": 36
       },
       {
-       "precio": 92.09,
-       "desde": 91.69,
-       "hasta": 92.49,
-       "toques": 2,
-       "dist_pct": -2.76,
+       "precio": 90.62,
+       "desde": 90.36,
+       "hasta": 90.92,
+       "toques": 3,
+       "dist_pct": -3.71,
        "tipo": "los dos",
-       "hace_velas": 8
+       "hace_velas": 43
       }
      ],
      "en_zona": [],
      "mas_tocados": [
       {
-       "precio": 73.9,
-       "desde": 73.22,
-       "hasta": 74.55,
-       "toques": 6,
-       "dist_pct": -21.96,
-       "tipo": "los dos",
-       "hace_velas": 173
-      },
-      {
        "precio": 85.44,
        "desde": 85.13,
        "hasta": 85.68,
        "toques": 5,
-       "dist_pct": -9.78,
+       "dist_pct": -9.21,
        "tipo": "los dos",
-       "hace_velas": 59
+       "hace_velas": 60
       },
       {
-       "precio": 72.47,
-       "desde": 72.26,
-       "hasta": 72.69,
+       "precio": 74.24,
+       "desde": 73.95,
+       "hasta": 74.55,
        "toques": 4,
-       "dist_pct": -23.48,
-       "tipo": "techo",
-       "hace_velas": 376
+       "dist_pct": -21.12,
+       "tipo": "los dos",
+       "hace_velas": 174
       },
       {
-       "precio": 71.64,
-       "desde": 71.32,
-       "hasta": 71.89,
+       "precio": 72.27,
+       "desde": 71.89,
+       "hasta": 72.47,
        "toques": 4,
-       "dist_pct": -24.36,
+       "dist_pct": -23.21,
        "tipo": "techo",
-       "hace_velas": 260
+       "hace_velas": 283
+      },
+      {
+       "precio": 71.43,
+       "desde": 71.06,
+       "hasta": 71.71,
+       "toques": 4,
+       "dist_pct": -24.1,
+       "tipo": "techo",
+       "hace_velas": 261
       }
      ]
     },
     "resultados": null,
-    "titulares": []
+    "titulares": [
+     "CocaCola Company (The) (KO) Is a Trending Stock: Facts to Know Before Betting on It - Yahoo! Finance Canada",
+     "Coca-Cola: An Easy Stock To Own In 2027 (NYSE:KO) - Seeking Alpha",
+     "How to Build a $100-a-Month Dividend Portfolio in 2027 With 3 Stocks That Pay Quarterly - The Motley Fool",
+     "Coca-Cola (KO) Paid $87.40 for Its Own Stock; Now Near $95 - FourWeekMBA",
+     "Can Coca-Cola stock beat the index while its price falls for NYSE:KO by chanceuponatrade - TradingView"
+    ]
    },
    {
     "ticker": "NVDA",
     "nombre": "Nvidia",
-    "fecha": "2026-12-29",
-    "precio": 140.11,
-    "dia": -1.2266516872013966,
-    "semana": -0.9403293326480711,
-    "mes": -6.897471263155753,
-    "ano": -24.87399431080345,
+    "fecha": "2026-12-30",
+    "precio": 136.67,
+    "dia": -2.455215492413676,
+    "semana": 1.2895616894792683,
+    "mes": -10.409704729684377,
+    "ano": -26.718499641316185,
     "niveles": {
-     "precio": 140.11,
-     "ema50": 159.72,
-     "ema200": 187.29,
-     "dist_ema50": -12.28,
-     "dist_ema200": -25.19,
+     "precio": 136.67,
+     "ema50": 158.81,
+     "ema200": 186.76,
+     "dist_ema50": -13.94,
+     "dist_ema200": -26.82,
      "max52": 243.37,
      "min52": 118.25,
-     "atr": 6.48,
+     "atr": 6.45,
      "resistencias": [
       {
        "precio": 144.68,
        "desde": 143.44,
        "hasta": 145.93,
        "toques": 2,
-       "dist_pct": 3.27,
+       "dist_pct": 5.86,
        "tipo": "techo",
-       "hace_velas": 5
+       "hace_velas": 6
       },
       {
        "precio": 164.17,
        "desde": 163.2,
        "hasta": 165.14,
        "toques": 2,
-       "dist_pct": 17.17,
+       "dist_pct": 20.12,
        "tipo": "suelo",
-       "hace_velas": 189
+       "hace_velas": 190
       }
      ],
      "soportes": [
       {
        "precio": 123.69,
-       "desde": 122.72,
-       "hasta": 124.67,
+       "desde": 122.73,
+       "hasta": 124.66,
        "toques": 2,
-       "dist_pct": -11.72,
+       "dist_pct": -9.49,
        "tipo": "los dos",
-       "hace_velas": 25
+       "hace_velas": 26
       },
       {
        "precio": 118.25,
        "desde": 117.28,
        "hasta": 119.22,
        "toques": 1,
-       "dist_pct": -15.6,
+       "dist_pct": -13.48,
        "tipo": "suelo",
        "extremo": "mínimo 52 sem"
       }
@@ -1392,191 +1398,201 @@
        "desde": 193.63,
        "hasta": 199.34,
        "toques": 9,
-       "dist_pct": 39.82,
+       "dist_pct": 43.34,
        "tipo": "los dos",
-       "hace_velas": 114
+       "hace_velas": 115
       },
       {
        "precio": 187.58,
        "desde": 184.47,
        "hasta": 190.44,
        "toques": 8,
-       "dist_pct": 33.88,
+       "dist_pct": 37.25,
        "tipo": "los dos",
-       "hace_velas": 106
+       "hace_velas": 107
       },
       {
        "precio": 170.07,
        "desde": 168.41,
        "hasta": 171.5,
        "toques": 7,
-       "dist_pct": 21.38,
+       "dist_pct": 24.44,
        "tipo": "los dos",
-       "hace_velas": 24
+       "hace_velas": 25
       },
       {
        "precio": 177.9,
        "desde": 174.64,
        "hasta": 180.28,
        "toques": 6,
-       "dist_pct": 26.97,
+       "dist_pct": 30.17,
        "tipo": "los dos",
-       "hace_velas": 209
+       "hace_velas": 210
       }
      ]
     },
     "resultados": null,
     "titulares": [
-     "5 Stocks I Like More Than Nvidia for 2027 - The Motley Fool",
-     "Nvidia Was the Worst-Performing Mag 7 This Year. How to Play NVDA Stock in 2027. - Barchart.com",
-     "Nvidia: A 51% Drop Is Not A Buy Signal (NASDAQ:NVDA) - Seeking Alpha",
-     "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’ - Yahoo Finance",
-     "Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen. - Nasdaq"
+     "META_TITLE_QUOTE - Yahoo Finance",
+     "I'm Calling It: Nvidia Will Be a Very Different Stock After Jan. 3, 2027 for 1 Reason - Nasdaq",
+     "Jensen Huang Wants Nvidia to Get Paid for the Same AI Chip for Years. Here's the Catch for NVDA Stock. - 24/7 Wall St.",
+     "Nvidia Stock (NVDA) Falls 2.5% as Chip Stocks Retreat (Dec 30) - Gotrade",
+     "Nvidia: Setting Out My Top Pick For 2027 (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha"
     ]
    },
    {
     "ticker": "AAPL",
     "nombre": "Apple",
-    "fecha": "2026-12-29",
-    "precio": 343.4,
-    "dia": -0.10472883957214352,
-    "semana": 0.4064162133184057,
-    "mes": -4.22268485736944,
-    "ano": 26.315019642338356,
+    "fecha": "2026-12-30",
+    "precio": 339.98,
+    "dia": -0.9959181627671176,
+    "semana": -0.4567539730527814,
+    "mes": -3.9604488739186094,
+    "ano": 25.057025419417478,
     "niveles": {
-     "precio": 343.4,
-     "ema50": 342.27,
-     "ema200": 317.37,
-     "dist_ema50": 0.33,
-     "dist_ema200": 8.2,
+     "precio": 339.98,
+     "ema50": 342.18,
+     "ema200": 317.58,
+     "dist_ema50": -0.64,
+     "dist_ema200": 7.05,
      "max52": 360.83,
      "min52": 243.42,
-     "atr": 6.11,
+     "atr": 6.07,
      "resistencias": [
       {
        "precio": 346.02,
        "desde": 344.57,
        "hasta": 348.15,
        "toques": 3,
-       "dist_pct": 0.76,
+       "dist_pct": 1.78,
        "tipo": "techo",
-       "hace_velas": 53
+       "hace_velas": 54
       },
       {
        "precio": 353.22,
        "desde": 351.73,
        "hasta": 354.7,
        "toques": 2,
-       "dist_pct": 2.86,
+       "dist_pct": 3.89,
        "tipo": "techo",
-       "hace_velas": 14
+       "hace_velas": 15
       }
      ],
      "soportes": [
-      {
-       "precio": 339.63,
-       "desde": 338.7,
-       "hasta": 340.56,
-       "toques": 2,
-       "dist_pct": -1.1,
-       "tipo": "suelo",
-       "hace_velas": 25
-      },
       {
        "precio": 324.78,
        "desde": 323.2,
        "hasta": 325.81,
        "toques": 3,
-       "dist_pct": -5.42,
+       "dist_pct": -4.47,
        "tipo": "suelo",
-       "hace_velas": 8
+       "hace_velas": 9
+      },
+      {
+       "precio": 319.01,
+       "desde": 317.4,
+       "hasta": 320.28,
+       "toques": 3,
+       "dist_pct": -6.17,
+       "tipo": "los dos",
+       "hace_velas": 91
       }
      ],
-     "en_zona": [],
+     "en_zona": [
+      {
+       "precio": 339.63,
+       "desde": 338.7,
+       "hasta": 340.56,
+       "toques": 2,
+       "dist_pct": -0.1,
+       "tipo": "suelo",
+       "hace_velas": 26
+      }
+     ],
      "mas_tocados": [
       {
        "precio": 244.57,
        "desde": 241.32,
        "hasta": 247.19,
        "toques": 6,
-       "dist_pct": -28.78,
+       "dist_pct": -28.06,
        "tipo": "los dos",
-       "hace_velas": 189
+       "hace_velas": 190
       },
       {
        "precio": 214.69,
        "desde": 212.94,
        "hasta": 216.23,
        "toques": 5,
-       "dist_pct": -37.48,
+       "dist_pct": -36.85,
        "tipo": "techo",
-       "hace_velas": 363
+       "hace_velas": 364
       },
       {
        "precio": 275.97,
        "desde": 273.75,
        "hasta": 277.32,
        "toques": 4,
-       "dist_pct": -19.64,
+       "dist_pct": -18.83,
        "tipo": "los dos",
-       "hace_velas": 129
+       "hace_velas": 130
       },
       {
        "precio": 346.02,
        "desde": 344.57,
        "hasta": 348.15,
        "toques": 3,
-       "dist_pct": 0.76,
+       "dist_pct": 1.78,
        "tipo": "techo",
-       "hace_velas": 53
+       "hace_velas": 54
       }
      ]
     },
     "resultados": null,
     "titulares": [
-     "Apple Inc. (AAPL) stock price, news, quote and history - Yahoo Finance UK",
+     "Apple Inc. (AAPL.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "Apple stock leads Mag 7 this year, but $345 level stands in the way (AAPL) - Seeking Alpha",
+     "Apple (AAPL) Stock Slips Near 50-Day Average at $340 - GuruFocus",
      "What's Going On With Apple Stock? - Benzinga",
-     "Apple Inc. $AAPL Stock Holdings Boosted by 49 Wealth Management LLC - InsuranceNewsNet",
-     "Apple Stock (AAPL): A Premium Business Worth a Premium Price - The Globe and Mail",
-     "Apple (AAPL) Down 0.1%: GF Value $302.79 vs $343.40 - GuruFocus"
+     "Apple Stock (AAPL): A Premium Business Worth a Premium Price - The Globe and Mail"
     ]
    },
    {
     "ticker": "MSFT",
     "nombre": "Microsoft",
-    "fecha": "2026-12-29",
-    "precio": 461.84,
-    "dia": -0.40756789590079556,
-    "semana": 0.6713720696446934,
-    "mes": -6.2919771495573045,
-    "ano": -4.503535626979049,
+    "fecha": "2026-12-30",
+    "precio": 462.17,
+    "dia": 0.07145701811461791,
+    "semana": 0.7103810637401731,
+    "mes": -5.13752014617368,
+    "ano": -4.435296701133195,
     "niveles": {
-     "precio": 461.84,
-     "ema50": 478.75,
-     "ema200": 469.6,
-     "dist_ema50": -3.53,
-     "dist_ema200": -1.65,
+     "precio": 462.17,
+     "ema50": 478.1,
+     "ema200": 469.5,
+     "dist_ema50": -3.33,
+     "dist_ema200": -1.56,
      "max52": 559.15,
      "min52": 349.2,
-     "atr": 12.15,
+     "atr": 11.16,
      "resistencias": [
       {
        "precio": 467.9,
        "desde": 464.89,
        "hasta": 470.88,
        "toques": 4,
-       "dist_pct": 1.31,
+       "dist_pct": 1.24,
        "tipo": "los dos",
-       "hace_velas": 146
+       "hace_velas": 147
       },
       {
        "precio": 480.44,
        "desde": 477.15,
        "hasta": 483.74,
        "toques": 2,
-       "dist_pct": 4.03,
+       "dist_pct": 3.95,
        "tipo": "los dos",
-       "hace_velas": 92
+       "hace_velas": 93
       }
      ],
      "soportes": [
@@ -1585,18 +1601,18 @@
        "desde": 427.98,
        "hasta": 433.7,
        "toques": 3,
-       "dist_pct": -6.58,
+       "dist_pct": -6.64,
        "tipo": "techo",
-       "hace_velas": 154
+       "hace_velas": 155
       },
       {
        "precio": 421.18,
        "desde": 418.67,
        "hasta": 423.68,
        "toques": 2,
-       "dist_pct": -8.8,
+       "dist_pct": -8.87,
        "tipo": "los dos",
-       "hace_velas": 8
+       "hace_velas": 9
       }
      ],
      "en_zona": [],
@@ -1606,104 +1622,104 @@
        "desde": 486.0,
        "hasta": 493.5,
        "toques": 6,
-       "dist_pct": 6.26,
+       "dist_pct": 6.18,
        "tipo": "los dos",
-       "hace_velas": 76
-      },
-      {
-       "precio": 408.04,
-       "desde": 400.88,
-       "hasta": 413.05,
-       "toques": 5,
-       "dist_pct": -11.65,
-       "tipo": "los dos",
-       "hace_velas": 115
+       "hace_velas": 77
       },
       {
        "precio": 395.38,
        "desde": 392.32,
        "hasta": 398.01,
        "toques": 5,
-       "dist_pct": -14.39,
+       "dist_pct": -14.45,
        "tipo": "los dos",
-       "hace_velas": 122
+       "hace_velas": 123
       },
       {
        "precio": 467.9,
        "desde": 464.89,
        "hasta": 470.88,
        "toques": 4,
-       "dist_pct": 1.31,
+       "dist_pct": 1.24,
        "tipo": "los dos",
-       "hace_velas": 146
+       "hace_velas": 147
+      },
+      {
+       "precio": 431.46,
+       "desde": 427.98,
+       "hasta": 433.7,
+       "toques": 3,
+       "dist_pct": -6.64,
+       "tipo": "techo",
+       "hace_velas": 155
       }
      ]
     },
     "resultados": null,
     "titulares": [
-     "Microsoft Corporation (MSFT) stock price, news, quote and history - Yahoo Finance Singapore",
-     "Microsoft (MSFT) Stock Price, Quote, News & History - Benzinga",
-     "How Deep Could Microsoft Stock’s Next Fall Go? - Trefis",
-     "$10,000 in Microsoft Stock vs. $10,000 in Amazon: Which Could Be Worth More by 2030? - 24/7 Wall St.",
-     "Microsoft's Own Leaders Are Worried About AI. Should Stock Investors Be? - BeInCrypto"
+     "Microsoft Corporation (MSF.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up? - The Motley Fool",
+     "Why Is Microsoft Stock Up? MSFT Rises 0.1% to $462.17 (Dec 30) - Gotrade",
+     "Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 — Calls It ‘Probably The Most Underestimated’ Large Cap - TradingView",
+     "Microsoft: Still A Quality Growth Stock (MSFT) - Seeking Alpha"
     ]
    },
    {
     "ticker": "GOOGL",
     "nombre": "Alphabet",
-    "fecha": "2026-12-29",
-    "precio": 285.55,
-    "dia": -1.5887840539556164,
-    "semana": -1.5887840539556164,
-    "mes": 3.851468092448207,
-    "ano": -8.769971951128197,
+    "fecha": "2026-12-30",
+    "precio": 282.05,
+    "dia": -1.2257048326465347,
+    "semana": -2.7145506588931334,
+    "mes": -4.441664082694818,
+    "ano": -9.888182813748003,
     "niveles": {
-     "precio": 285.55,
-     "ema50": 293.83,
-     "ema200": 314.55,
-     "dist_ema50": -2.82,
-     "dist_ema200": -9.22,
+     "precio": 282.05,
+     "ema50": 293.37,
+     "ema200": 314.22,
+     "dist_ema50": -3.86,
+     "dist_ema200": -10.24,
      "max52": 408.61,
      "min52": 259.0,
-     "atr": 8.0,
+     "atr": 7.93,
      "resistencias": [
       {
        "precio": 294.95,
        "desde": 291.59,
        "hasta": 296.69,
        "toques": 5,
-       "dist_pct": 3.29,
+       "dist_pct": 4.57,
        "tipo": "los dos",
-       "hace_velas": 5
+       "hace_velas": 6
       },
       {
-       "precio": 304.37,
+       "precio": 303.32,
        "desde": 301.68,
-       "hasta": 306.46,
-       "toques": 3,
-       "dist_pct": 6.59,
-       "tipo": "los dos",
-       "hace_velas": 19
+       "hasta": 304.97,
+       "toques": 2,
+       "dist_pct": 7.54,
+       "tipo": "techo",
+       "hace_velas": 20
       }
      ],
      "soportes": [
       {
        "precio": 271.4,
-       "desde": 270.2,
-       "hasta": 272.61,
+       "desde": 270.22,
+       "hasta": 272.59,
        "toques": 2,
-       "dist_pct": -4.95,
+       "dist_pct": -3.77,
        "tipo": "suelo",
-       "hace_velas": 189
+       "hace_velas": 190
       },
       {
        "precio": 260.87,
        "desde": 259.0,
        "hasta": 262.73,
        "toques": 2,
-       "dist_pct": -8.64,
+       "dist_pct": -7.51,
        "tipo": "suelo",
-       "hace_velas": 8
+       "hace_velas": 9
       }
      ],
      "en_zona": [],
@@ -1713,73 +1729,82 @@
        "desde": 291.59,
        "hasta": 296.69,
        "toques": 5,
-       "dist_pct": 3.29,
+       "dist_pct": 4.57,
        "tipo": "los dos",
-       "hace_velas": 5
+       "hace_velas": 6
       },
       {
        "precio": 349.51,
        "desde": 346.36,
        "hasta": 351.6,
        "toques": 4,
-       "dist_pct": 22.4,
+       "dist_pct": 23.92,
        "tipo": "los dos",
-       "hace_velas": 88
+       "hace_velas": 89
       },
       {
        "precio": 163.8,
        "desde": 161.72,
        "hasta": 166.1,
        "toques": 4,
-       "dist_pct": -42.64,
+       "dist_pct": -41.92,
        "tipo": "los dos",
-       "hace_velas": 382
+       "hace_velas": 383
       },
       {
-       "precio": 304.37,
-       "desde": 301.68,
-       "hasta": 306.46,
+       "precio": 328.92,
+       "desde": 327.74,
+       "hasta": 330.2,
        "toques": 3,
-       "dist_pct": 6.59,
+       "dist_pct": 16.62,
        "tipo": "los dos",
-       "hace_velas": 19
+       "hace_velas": 77
       }
      ]
     },
     "resultados": null,
     "titulares": [
-     "Alphabet (GOOGL) CFO Ashkenazi exercised or converted 10,163 Class C Google Stock Units - Quantisnow",
-     "Alphabet: The December Rally Does Not Fix The Per-Share Math (Downgrade To Hold) - Seeking Alpha",
-     "Google Says Attacker Stole Code From Two Gemini AI Models In Christmas Cyberattack - Investor's Business Daily",
+     "Alphabet (GOOGL) Stock Quotes, Company News And Chart Analysis - Investor's Business Daily",
+     "Alphabet Inc. (GOOG) Dips More Than Broader Market: What You Should Know - Yahoo Finance",
+     "Stock Market Today: Alphabet Hack (GOOGL), Micron Slide (MU) and a Death Cross (SPY) Weigh on Wall Street - ChartMill",
      "Anthropic vs. Alphabet: Which AI Stock Has the Edge Right Now? - TradingView",
-     "Alphabet Stock Price Prediction: What Could GOOGL Be Worth by 2030? - Benzinga"
+     "Alphabet (GOOGL) CFO Ashkenazi exercised or converted 10,163 Class C Google Stock Units - Quantisnow"
     ]
    },
    {
     "ticker": "AMZN",
     "nombre": "Amazon",
-    "fecha": "2026-12-29",
-    "precio": 273.99,
-    "dia": -0.018252192740930706,
-    "semana": 1.6207978622980512,
-    "mes": 7.819138792295521,
-    "ano": 18.702877367782953,
+    "fecha": "2026-12-30",
+    "precio": 271.84,
+    "dia": -0.7846979718657776,
+    "semana": -0.3628597599599881,
+    "mes": 5.063000153802744,
+    "ano": 17.77141829653164,
     "niveles": {
-     "precio": 273.99,
-     "ema50": 259.76,
-     "ema200": 250.71,
-     "dist_ema50": 5.48,
-     "dist_ema200": 9.29,
+     "precio": 271.84,
+     "ema50": 260.23,
+     "ema200": 250.9,
+     "dist_ema50": 4.46,
+     "dist_ema200": 8.34,
      "max52": 287.2,
      "min52": 196.0,
-     "atr": 5.79,
+     "atr": 5.71,
      "resistencias": [
       {
+       "precio": 274.7,
+       "desde": 273.81,
+       "hasta": 275.53,
+       "toques": 3,
+       "dist_pct": 1.05,
+       "tipo": "techo",
+       "hace_velas": 27
+      },
+      {
        "precio": 287.2,
-       "desde": 286.33,
-       "hasta": 288.07,
+       "desde": 286.34,
+       "hasta": 288.06,
        "toques": 1,
-       "dist_pct": 4.82,
+       "dist_pct": 5.65,
        "tipo": "techo",
        "extremo": "máximo 52 sem"
       }
@@ -1790,135 +1815,125 @@
        "desde": 265.34,
        "hasta": 267.56,
        "toques": 3,
-       "dist_pct": -2.69,
+       "dist_pct": -1.92,
        "tipo": "techo",
-       "hace_velas": 18
+       "hace_velas": 19
       },
       {
        "precio": 257.84,
        "desde": 255.19,
        "hasta": 259.49,
        "toques": 4,
-       "dist_pct": -5.89,
+       "dist_pct": -5.15,
        "tipo": "los dos",
-       "hace_velas": 69
+       "hace_velas": 70
       }
      ],
-     "en_zona": [
-      {
-       "precio": 274.7,
-       "desde": 273.8,
-       "hasta": 275.54,
-       "toques": 3,
-       "dist_pct": 0.26,
-       "tipo": "techo",
-       "hace_velas": 26
-      }
-     ],
+     "en_zona": [],
      "mas_tocados": [
       {
-       "precio": 226.74,
-       "desde": 224.7,
+       "precio": 227.08,
+       "desde": 225.55,
        "hasta": 229.36,
-       "toques": 7,
-       "dist_pct": -17.24,
+       "toques": 6,
+       "dist_pct": -16.46,
        "tipo": "los dos",
-       "hace_velas": 40
-      },
-      {
-       "precio": 220.44,
-       "desde": 218.4,
-       "hasta": 221.83,
-       "toques": 5,
-       "dist_pct": -19.55,
-       "tipo": "los dos",
-       "hace_velas": 206
+       "hace_velas": 41
       },
       {
        "precio": 257.84,
        "desde": 255.19,
        "hasta": 259.49,
        "toques": 4,
-       "dist_pct": -5.89,
+       "dist_pct": -5.15,
        "tipo": "los dos",
-       "hace_velas": 69
+       "hace_velas": 70
       },
       {
        "precio": 244.28,
        "desde": 242.52,
        "hasta": 245.56,
        "toques": 4,
-       "dist_pct": -10.84,
+       "dist_pct": -10.14,
        "tipo": "los dos",
-       "hace_velas": 8
+       "hace_velas": 9
+      },
+      {
+       "precio": 220.09,
+       "desde": 218.4,
+       "hasta": 220.99,
+       "toques": 4,
+       "dist_pct": -19.04,
+       "tipo": "los dos",
+       "hace_velas": 207
       }
      ]
     },
     "resultados": null,
     "titulares": [
-     "Amazon Stock (AMZN) Looks Cheap for a Cloud Business Growing This Fast - Yahoo Finance",
-     "Amazon (AMZN) Stock Price History, Returns by Year & Splits - CoinGlass",
-     "$10,000 in Microsoft Stock vs. $10,000 in Amazon: Which Could Be Worth More by 2030? - 24/7 Wall St.",
-     "Amazon: Wall Street Wants Spending Cuts-I Don't (NASDAQ:AMZN) - Seeking Alpha",
-     "Amazon.com, Inc. $AMZN Stock Sold by Mirabaud Asset Management Ltd - InsuranceNewsNet"
+     "Amazon(AMZN) Stock Price Today | Quotes & News - Moomoo",
+     "Amazon: What I Got Wrong About AI Capex (Rating Upgrade) - Seeking Alpha",
+     "3 Great Companies on My Watch List for 2027, and the Stock Price I'd Want for Each - Nasdaq",
+     "Why Is Amazon Stock Down? AMZN Falls 0.8% to $271.84 (Dec 30) - Gotrade",
+     "Amazon Stock (AMZN) Looks Cheap for a Cloud Business Growing This Fast - Yahoo Finance"
     ]
    },
    {
     "ticker": "META",
     "nombre": "Meta",
-    "fecha": "2026-12-29",
-    "precio": 722.07,
-    "dia": -0.9655577579216978,
-    "semana": -0.05812992786515814,
-    "mes": 14.80380025737318,
-    "ano": 9.389625346107678,
+    "fecha": "2026-12-30",
+    "precio": 705.19,
+    "dia": -2.337724141924258,
+    "semana": -3.667829133907574,
+    "mes": 11.321772941924158,
+    "ano": 6.832397665631218,
     "niveles": {
-     "precio": 722.07,
-     "ema50": 666.77,
-     "ema200": 646.71,
-     "dist_ema50": 8.29,
-     "dist_ema200": 11.65,
+     "precio": 705.19,
+     "ema50": 668.28,
+     "ema200": 647.25,
+     "dist_ema50": 5.52,
+     "dist_ema200": 8.95,
      "max52": 779.82,
      "min52": 520.26,
-     "atr": 22.12,
+     "atr": 22.11,
      "resistencias": [
-      {
-       "precio": 738.99,
-       "desde": 731.0,
-       "hasta": 744.0,
-       "toques": 5,
-       "dist_pct": 2.34,
-       "tipo": "los dos",
-       "hace_velas": 230
-      },
-      {
-       "precio": 753.53,
-       "desde": 747.9,
-       "hasta": 759.16,
-       "toques": 2,
-       "dist_pct": 4.36,
-       "tipo": "techo",
-       "hace_velas": 292
-      }
-     ],
-     "soportes": [
       {
        "precio": 714.8,
        "desde": 711.0,
        "hasta": 721.73,
        "toques": 3,
-       "dist_pct": -1.01,
+       "dist_pct": 1.36,
        "tipo": "los dos",
-       "hace_velas": 56
+       "hace_velas": 57
       },
+      {
+       "precio": 738.99,
+       "desde": 731.0,
+       "hasta": 744.0,
+       "toques": 5,
+       "dist_pct": 4.79,
+       "tipo": "los dos",
+       "hace_velas": 231
+      }
+     ],
+     "soportes": [
       {
        "precio": 691.72,
        "desde": 686.08,
        "hasta": 699.33,
        "toques": 6,
-       "dist_pct": -4.2,
+       "dist_pct": -1.91,
        "tipo": "los dos",
-       "hace_velas": 116
+       "hace_velas": 117
+      },
+      {
+       "precio": 669.67,
+       "desde": 662.67,
+       "hasta": 673.58,
+       "toques": 3,
+       "dist_pct": -5.04,
+       "tipo": "techo",
+       "hace_velas": 208
       }
      ],
      "en_zona": [],
@@ -1928,221 +1943,211 @@
        "desde": 686.08,
        "hasta": 699.33,
        "toques": 6,
-       "dist_pct": -4.2,
+       "dist_pct": -1.91,
        "tipo": "los dos",
-       "hace_velas": 116
+       "hace_velas": 117
       },
       {
        "precio": 738.99,
        "desde": 731.0,
        "hasta": 744.0,
        "toques": 5,
-       "dist_pct": 2.34,
+       "dist_pct": 4.79,
        "tipo": "los dos",
-       "hace_velas": 230
-      },
-      {
-       "precio": 629.2,
-       "desde": 622.65,
-       "hasta": 633.88,
-       "toques": 4,
-       "dist_pct": -12.86,
-       "tipo": "los dos",
-       "hace_velas": 217
+       "hace_velas": 231
       },
       {
        "precio": 593.99,
        "desde": 588.55,
        "hasta": 600.0,
        "toques": 4,
-       "dist_pct": -17.74,
+       "dist_pct": -15.77,
        "tipo": "suelo",
-       "hace_velas": 152
+       "hace_velas": 153
+      },
+      {
+       "precio": 579.19,
+       "desde": 574.66,
+       "hasta": 583.8,
+       "toques": 4,
+       "dist_pct": -17.87,
+       "tipo": "suelo",
+       "hace_velas": 37
       }
      ]
     },
     "resultados": null,
     "titulares": [
-     "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia - Yahoo Finance",
-     "Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest - The Motley Fool",
-     "Meta Platforms: 'All Your iPhone Are Belong To Us' (NASDAQ:META) - Seeking Alpha",
-     "The Zacks Analyst Blog Highlights Anthropic, Meta Platforms, Alphabet and Microsoft - Nasdaq",
-     "Meta Stock Faces a $45.8 Billion Legal Tally, 2.3 Times Its Reserve - TradingView"
+     "Meta, IBD Stock Of The Day, Slips After AI Chief Disparages Humans - Investor's Business Daily",
+     "Meta Stock Slips for 3rd Straight Day: What's Going On? - Benzinga",
+     "Meta Stock Once Turned $500,000 Into $116,000 - Trefis",
+     "Growing concerns over AI's impact on jobs and society - Meta stock outlook: What should investors watch next? - The Economic Times",
+     "Meta Platforms (META) Registers a Bigger Fall Than the Market: Important Facts to Note - Yahoo Finance"
     ]
    },
    {
     "ticker": "TSLA",
     "nombre": "Tesla",
-    "fecha": "2026-12-29",
-    "precio": 384.24,
-    "dia": -0.4120976578353197,
-    "semana": -1.8644373885764343,
-    "mes": -3.940002441406254,
-    "ano": -14.560173176330082,
+    "fecha": "2026-12-30",
+    "precio": 387.54,
+    "dia": 0.8588430133297686,
+    "semana": -1.1780893191668196,
+    "mes": -6.330215779843851,
+    "ano": -13.82637919305395,
     "niveles": {
-     "precio": 384.24,
-     "ema50": 380.93,
-     "ema200": 380.87,
-     "dist_ema50": 0.87,
-     "dist_ema200": 0.88,
-     "max52": 469.4,
+     "precio": 387.54,
+     "ema50": 381.19,
+     "ema200": 380.85,
+     "dist_ema50": 1.67,
+     "dist_ema200": 1.76,
+     "max52": 463.12,
      "min52": 297.38,
-     "atr": 13.72,
+     "atr": 13.13,
      "resistencias": [
+      {
+       "precio": 391.1,
+       "desde": 388.56,
+       "hasta": 393.63,
+       "toques": 2,
+       "dist_pct": 0.92,
+       "tipo": "los dos",
+       "hace_velas": 56
+      },
       {
        "precio": 407.83,
        "desde": 404.4,
        "hasta": 411.45,
        "toques": 4,
-       "dist_pct": 6.14,
+       "dist_pct": 5.24,
        "tipo": "los dos",
-       "hace_velas": 5
-      },
-      {
-       "precio": 417.05,
-       "desde": 413.9,
-       "hasta": 420.34,
-       "toques": 6,
-       "dist_pct": 8.54,
-       "tipo": "los dos",
-       "hace_velas": 39
+       "hace_velas": 6
       }
      ],
      "soportes": [
+      {
+       "precio": 383.79,
+       "desde": 380.15,
+       "hasta": 387.53,
+       "toques": 6,
+       "dist_pct": -0.97,
+       "tipo": "los dos",
+       "hace_velas": 66
+      },
       {
        "precio": 366.83,
        "desde": 364.02,
        "hasta": 368.6,
        "toques": 5,
-       "dist_pct": -4.53,
+       "dist_pct": -5.34,
        "tipo": "los dos",
-       "hace_velas": 89
-      },
-      {
-       "precio": 351.86,
-       "desde": 345.88,
-       "hasta": 357.54,
-       "toques": 6,
-       "dist_pct": -8.43,
-       "tipo": "los dos",
-       "hace_velas": 50
+       "hace_velas": 90
       }
      ],
-     "en_zona": [
-      {
-       "precio": 385.61,
-       "desde": 380.15,
-       "hasta": 393.63,
-       "toques": 8,
-       "dist_pct": 0.36,
-       "tipo": "los dos",
-       "hace_velas": 55
-      }
-     ],
+     "en_zona": [],
      "mas_tocados": [
       {
-       "precio": 385.61,
-       "desde": 380.15,
-       "hasta": 393.63,
+       "precio": 343.19,
+       "desde": 337.24,
+       "hasta": 349.33,
        "toques": 8,
-       "dist_pct": 0.36,
+       "dist_pct": -11.44,
        "tipo": "los dos",
-       "hace_velas": 55
+       "hace_velas": 12
       },
       {
-       "precio": 351.86,
-       "desde": 345.88,
-       "hasta": 357.54,
+       "precio": 383.79,
+       "desde": 380.15,
+       "hasta": 387.53,
        "toques": 6,
-       "dist_pct": -8.43,
+       "dist_pct": -0.97,
        "tipo": "los dos",
-       "hace_velas": 50
+       "hace_velas": 66
       },
       {
        "precio": 417.05,
        "desde": 413.9,
        "hasta": 420.34,
        "toques": 6,
-       "dist_pct": 8.54,
+       "dist_pct": 7.61,
        "tipo": "los dos",
-       "hace_velas": 39
+       "hace_velas": 40
       },
       {
        "precio": 295.18,
        "desde": 288.77,
        "hasta": 300.41,
        "toques": 6,
-       "dist_pct": -23.18,
+       "dist_pct": -23.83,
        "tipo": "los dos",
-       "hace_velas": 106
+       "hace_velas": 107
       }
      ]
     },
     "resultados": null,
     "titulares": [
-     "Tesla’s Driver-Assist Is Coming to All 27 EU Countries, But Not Every Tesla Qualifies. What It Means for TSLA Stock. - Yahoo Finance",
-     "Tesla Stock (TSLA) Falls 0.4% for 3rd Straight Session (Dec 29) - Gotrade",
-     "Tesla (TSLA) Down 0.4% but Still Overvalued - GuruFocus",
-     "Tesla door handles face broader NHTSA engineering analysis (TSLA) - Seeking Alpha",
-     "Tesla Tops on Consumer Reports List; Tesla Stock (NASDAQ:TSLA) Slips - TipRanks"
+     "Tesla (TSLA) Stock Price History, Returns by Year & Splits - CoinGlass",
+     "Tesla is headed for its biggest annual stock decline since 2022 - Yahoo Finance",
+     "Tesla Stock (TSLA) Rises 0.9% to $387.54 (Dec 30) - Gotrade",
+     "Tesla’s FSD v15 An ‘Illustration’ Of Head Start In Consumer Autonomy, Says JPMorgan – TSLA Stock Eyes Best Day In Over 19 Months - Stocktwits",
+     "Tesla (TSLA) Nears Record Deliveries Despite Weak Stock - GuruFocus"
     ]
    },
    {
     "ticker": "INTC",
     "nombre": "Intel",
-    "fecha": "2026-12-29",
-    "precio": 57.5,
-    "dia": -1.6084850253219818,
-    "semana": -2.871622873362689,
-    "mes": 0.17421336491778572,
-    "ano": 55.82655182188488,
+    "fecha": "2026-12-30",
+    "precio": 56.57,
+    "dia": -1.617391835088311,
+    "semana": -0.5275175711184188,
+    "mes": -4.442569314562705,
+    "ano": 53.30622589581804,
     "niveles": {
-     "precio": 57.5,
-     "ema50": 65.66,
-     "ema200": 77.28,
-     "dist_ema50": -12.42,
-     "dist_ema200": -25.6,
+     "precio": 56.57,
+     "ema50": 65.3,
+     "ema200": 77.08,
+     "dist_ema50": -13.37,
+     "dist_ema200": -26.61,
      "max52": 142.35,
-     "min52": 35.82,
-     "atr": 3.02,
+     "min52": 36.82,
+     "atr": 2.95,
      "resistencias": [
       {
        "precio": 63.99,
-       "desde": 63.54,
-       "hasta": 64.44,
+       "desde": 63.55,
+       "hasta": 64.43,
        "toques": 2,
-       "dist_pct": 11.29,
+       "dist_pct": 13.12,
        "tipo": "techo",
-       "hace_velas": 17
+       "hace_velas": 18
       },
       {
        "precio": 84.9,
-       "desde": 84.44,
-       "hasta": 85.35,
+       "desde": 84.45,
+       "hasta": 85.34,
        "toques": 2,
-       "dist_pct": 47.64,
+       "dist_pct": 50.07,
        "tipo": "suelo",
-       "hace_velas": 46
+       "hace_velas": 47
       }
      ],
      "soportes": [
       {
        "precio": 51.43,
-       "desde": 50.94,
-       "hasta": 51.85,
+       "desde": 50.95,
+       "hasta": 51.84,
        "toques": 3,
-       "dist_pct": -10.56,
+       "dist_pct": -9.09,
        "tipo": "los dos",
-       "hace_velas": 9
+       "hace_velas": 10
       },
       {
        "precio": 49.16,
-       "desde": 48.71,
-       "hasta": 49.62,
+       "desde": 48.72,
+       "hasta": 49.61,
        "toques": 2,
-       "dist_pct": -14.5,
+       "dist_pct": -13.09,
        "tipo": "los dos",
-       "hace_velas": 22
+       "hace_velas": 23
       }
      ],
      "en_zona": [],
@@ -2152,46 +2157,46 @@
        "desde": 41.64,
        "hasta": 42.88,
        "toques": 4,
-       "dist_pct": -26.4,
+       "dist_pct": -25.19,
        "tipo": "los dos",
-       "hace_velas": 204
+       "hace_velas": 205
       },
       {
        "precio": 51.43,
-       "desde": 50.94,
-       "hasta": 51.85,
+       "desde": 50.95,
+       "hasta": 51.84,
        "toques": 3,
-       "dist_pct": -10.56,
+       "dist_pct": -9.09,
        "tipo": "los dos",
-       "hace_velas": 9
-      },
-      {
-       "precio": 63.99,
-       "desde": 63.54,
-       "hasta": 64.44,
-       "toques": 2,
-       "dist_pct": 11.29,
-       "tipo": "techo",
-       "hace_velas": 17
+       "hace_velas": 10
       },
       {
        "precio": 49.16,
-       "desde": 48.71,
-       "hasta": 49.62,
+       "desde": 48.72,
+       "hasta": 49.61,
        "toques": 2,
-       "dist_pct": -14.5,
+       "dist_pct": -13.09,
        "tipo": "los dos",
-       "hace_velas": 22
+       "hace_velas": 23
+      },
+      {
+       "precio": 63.99,
+       "desde": 63.55,
+       "hasta": 64.43,
+       "toques": 2,
+       "dist_pct": 13.12,
+       "tipo": "techo",
+       "hace_velas": 18
       }
      ]
     },
     "resultados": null,
     "titulares": [
-     "Dear Intel Stock Fans, Mark Your Calendars for January 1 - Barchart.com",
-     "Intel (INTC) Stock Still Looks Undervalued On Its 59% Run - Simply Wall St",
-     "Intel (INTC) Falls 1.6%, GF Value Says Overvalued - GuruFocus",
-     "INTC 261231 68.00P (INTC261231P68000) Stock Options Chain | Quotes & News - Moomoo",
-     "What's Going On With Intel Stock Tuesday? - Benzinga"
+     "Intel (INTC) Has Fallen 53% Since September. Did Billionaires Buy the Top? - Yahoo Finance",
+     "Which Dates Could Move Intel Stock The Most? - Trefis",
+     "Missed Intel (INTC)'s Run? What Holders Had To Believe - Yahoo Finance",
+     "Should You Buy Intel Stock Before Jan. 28? - The Motley Fool",
+     "Intel Stock Heads for Worst Quarter Since 1974 - Intel (NASDAQ:INTC) - Benzinga"
     ]
    }
   ],
